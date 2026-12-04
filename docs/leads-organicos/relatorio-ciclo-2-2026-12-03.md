@@ -1,8 +1,8 @@
 # Ciclo 2 — 03/12/2026
 
 Dados em [dados-2026-12-03/](dados-2026-12-03/). Search Console de 03/09 a
-01/12 (soma da aba Países), Bing Webmaster e uma leitura de IA (Gemini pela
-API). Não vieram: Cobertura, conversas do WhatsApp, estado do Perfil do
+01/12 (soma da aba Países), Bing Webmaster e uma leitura de IA (Gemini e GPT mini
+por API). Não vieram: Cobertura, conversas do WhatsApp, estado do Perfil do
 Google. **Nenhum título, descrição ou texto foi alterado nesta rodada.**
 
 ## Linha do Ciclo 2
@@ -76,10 +76,12 @@ impressões; o resto do acumulado vem de antes.
   `como-estudar-matematica-enem` 30, Coltec 19, `por-que-matematica-parece-
   dificil` 19. Isto contraria o `CLAUDE.md` ("o Bing importa para Copilot"):
   hoje é a superfície de IA em que o site mais aparece.
-- **Leitura de IA (Gemini, API):** presença nominal 0 de 8 na jornada, entidade
-  2 de 3, site usado como fonte em 4 de 11 respostas, **um fato errado**
-  (presencial em BH). Detalhe e limite do método em
-  [dados-2026-12-03/README.md](dados-2026-12-03/README.md).
+- **Leitura de IA (Gemini e GPT mini por API, com busca):** presença nominal 2
+  de 16 na jornada (ChatGPT 2 de 8, Gemini 0 de 8), recomendação 0 de 16,
+  entidade 5 de 6, site usado como fonte 14 vezes. **Seis fatos errados em 22
+  respostas, todos com dado de antes de 18/11** (presencial, R$ 60, R$ 80 no
+  Cálculo I). A página no ar está certa; a cópia que a busca guarda, não.
+  Detalhe e limites em [dados-2026-12-03/README.md](dados-2026-12-03/README.md).
 
 ## O que a medição derrubou ou confirmou
 
@@ -100,7 +102,9 @@ impressões; o resto do acumulado vem de antes.
 2. **Analytics sem cookie** (Cloudflare Web Analytics): o gatilho foi
    atingido.
 3. **Superprof e Perfil do Google** ainda dizem R$ 50 e presencial. A
-   leitura de IA já repetiu "presencial" (fato errado nº 1).
+   leitura de IA repetiu "presencial" e "R$ 60" (fatos errados nº 1 a 3);
+   o primeiro passo é fazer Bing e Google relerem as páginas de 18/11
+   (pedir reindexação e conferir o IndexNow).
 4. **Artigos de admissão:** conferir no edital de 2027 as datas de prova e
    resultado do CEFET-MG e do Coltec e agendar a revisão para depois delas
    (Manual 6.2, item 10). São 64% dos cliques.
@@ -114,7 +118,7 @@ decisão sobre onde declarar a data.
 
 ## Perguntas do Ciclo 3
 
-1. O fato errado "presencial" fecha em duas rodadas seguidas?
+1. Os três fatos errados (presencial, R$ 60, R$ 80 no Cálculo I) fecham em duas rodadas seguidas?
 2. O que o CEFET e o Coltec rendem em conversa depois de 15/12 (queda
    esperada de impressão)? Dá para medir com analytics?
 3. As consultas de contratação (posição 8 a 10) passam de 6 cliques?

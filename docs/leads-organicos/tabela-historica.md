@@ -20,7 +20,7 @@ meses transforma a série em ficção.
 | Conversas no WhatsApp | — | 1 | não informado | |
 | Conversas → diagnóstica | — | não informado | | |
 | Diagnóstica → pagante | — | não informado | | |
-| Superfícies de IA que citam (de 4) | 0 | 2 de 2 medidas¹ | 0 de 1 por nome; site é fonte em 4 de 11³ | |
+| Superfícies de IA que citam (de 4) | 0 | 2 de 2 medidas¹ | 2 de 2 medidas (API)³; nomeia 2 de 16 | |
 
 ¹ Ciclo 1 mediu só ChatGPT e Google Visão geral por IA; Gemini e Perplexity
 ficaram de fora por decisão da dona do projeto. O Ciclo 0 mediu as quatro.
@@ -33,7 +33,7 @@ Detalhe em [relatorio-ciclo-1-2026-10-03.md](relatorio-ciclo-1-2026-10-03.md).
 ² Mais a página de BH, que tem 340 impressões e 6 cliques e hoje responde 301.
 O total de URLs no sitemap é 35.
 
-³ Gemini pela API com busca ligada (uma superfície, linha de base própria),
+³ Gemini e GPT mini pela API com busca ligada (linha de base própria),
 fora da série de interface. Detalhe em
 [dados-2026-12-03/README.md](dados-2026-12-03/README.md).
 

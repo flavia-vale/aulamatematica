@@ -1,8 +1,8 @@
 # Ciclo 2 — 03/12/2026
 
 Dados em [dados-2026-12-03/](dados-2026-12-03/). Search Console de 03/09 a
-01/12 (soma da aba Países), Bing Webmaster e uma leitura de IA (Gemini pela
-API). Não vieram: Cobertura, conversas do WhatsApp, estado do Perfil do
+01/12 (soma da aba Países), Bing Webmaster e uma leitura de IA (Gemini e GPT mini
+por API). Não vieram: Cobertura, conversas do WhatsApp, estado do Perfil do
 Google. **Nenhum título, descrição ou texto foi alterado nesta rodada.**
 
 ## Linha do Ciclo 2
@@ -76,10 +76,12 @@ impressões; o resto do acumulado vem de antes.
   `como-estudar-matematica-enem` 30, Coltec 19, `por-que-matematica-parece-
   dificil` 19. Isto contraria o `CLAUDE.md` ("o Bing importa para Copilot"):
   hoje é a superfície de IA em que o site mais aparece.
-- **Leitura de IA (Gemini, API):** presença nominal 0 de 8 na jornada, entidade
-  2 de 3, site usado como fonte em 4 de 11 respostas, **um fato errado**
-  (presencial em BH). Detalhe e limite do método em
-  [dados-2026-12-03/README.md](dados-2026-12-03/README.md).
+- **Leitura de IA (Gemini e GPT mini por API, com busca):** presença nominal 2
+  de 16 na jornada (ChatGPT 2 de 8, Gemini 0 de 8), recomendação 0 de 16,
+  entidade 5 de 6, site usado como fonte 14 vezes. **Seis fatos errados em 22
+  respostas, todos com dado de antes de 18/11** (presencial, R$ 60, R$ 80 no
+  Cálculo I). A página no ar está certa; a cópia que a busca guarda, não.
+  Detalhe e limites em [dados-2026-12-03/README.md](dados-2026-12-03/README.md).
 
 ## O que a medição derrubou ou confirmou
 
@@ -100,7 +102,9 @@ impressões; o resto do acumulado vem de antes.
 2. **Analytics sem cookie** (Cloudflare Web Analytics): o gatilho foi
    atingido.
 3. **Superprof e Perfil do Google** ainda dizem R$ 50 e presencial. A
-   leitura de IA já repetiu "presencial" (fato errado nº 1).
+   leitura de IA repetiu "presencial" e "R$ 60" (fatos errados nº 1 a 3);
+   o primeiro passo é fazer Bing e Google relerem as páginas de 18/11
+   (pedir reindexação e conferir o IndexNow).
 4. **Artigos de admissão:** conferir no edital de 2027 as datas de prova e
    resultado do CEFET-MG e do Coltec e agendar a revisão para depois delas
    (Manual 6.2, item 10). São 64% dos cliques.
@@ -114,7 +118,7 @@ decisão sobre onde declarar a data.
 
 ## Perguntas do Ciclo 3
 
-1. O fato errado "presencial" fecha em duas rodadas seguidas?
+1. Os três fatos errados (presencial, R$ 60, R$ 80 no Cálculo I) fecham em duas rodadas seguidas?
 2. O que o CEFET e o Coltec rendem em conversa depois de 15/12 (queda
    esperada de impressão)? Dá para medir com analytics?
 3. As consultas de contratação (posição 8 a 10) passam de 6 cliques?
@@ -159,3 +163,36 @@ sem código, "Automatic setup" no mesmo painel.
 **Pedir indexação depois do deploy** (Manual 9.5): os 3 artigos acima, os 2
 de ENEM com link novo, home, `/professor-particular-de-matematica`,
 `/reforco-escolar-matematica` e `/enem-matematica`.
+
+## Corpos reescritos em 04/12 (pendência que ficara aberta)
+
+Título e descrição **não mudaram** nos dois artigos; só o corpo, o FAQ e o
+`updatedAt` (04/12).
+
+**`/blog/matematica-cefet-mg-prova-o-que-estudar`** (linha de base: 5.397
+impressões, 84 cliques, posição 6,35). Passou de "faltam sete semanas" para
+pós-prova. A data de resultado que faltava saiu do **próprio edital 491/2026**
+(PDF de 110 páginas, lido em 04/12; a fonte oficial é o portal da Copeve): caderno
+e gabarito preliminar em 30/11 depois das 20h, recursos até 01/12, gabarito
+definitivo em 03/12, resultado preliminar em 10/12, final em 15/12, matrícula
+em janeiro de 2027. Entraram também fatos do edital que o artigo não tinha:
+**15 das 50 questões são de matemática**, a matemática é o 2º critério de
+desempate, a eliminação por 20% da pontuação máxima (item 13.1) e a lista de
+espera (item 17.8). Seções novas: calendário depois da prova, peso da
+matemática, "se o seu filho já fez a prova" (as buscas `caderno de prova cefet
+2027`, 182 impressões, e `prova cefet 2027` são de gente pós-prova) e "para
+quem presta a próxima seleção". FAQ: saiu "dá para preparar nas semanas que
+faltam?", entraram resultado, o que fazer agora, lista de espera e quando
+começar. Hipótese a medir: as impressões de `caderno/prova cefet 2027` viram
+clique agora que o texto responde ao pós-prova.
+
+**`/blog/revisao-matematica-enem-2026-ultimas-semanas`** (linha de base: 108
+impressões, 3 cliques, posição 7,55). Virou plano por semana relativa ao
+segundo domingo, com as datas de 2026 marcadas como exemplo da edição. O
+Inep não tinha divulgado o calendário do ENEM 2027 (busca em 04/12; a
+fonte secundária diz "até 25/11"); o texto manda conferir o edital e não
+afirma data. Por isso o plano continua útil e sem prazo vencido.
+
+**Ainda aberto:** a regra `data-vencida` do `check-conteudo.mjs`; ela teria
+pegado os dois defeitos. Pedir indexação do CEFET-MG e do ENEM (e dos dois
+artigos que linkam o ENEM) depois do deploy.

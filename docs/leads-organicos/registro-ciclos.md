@@ -1826,14 +1826,12 @@ zero clique (6 cliques). Hipótese de que a mudança de 18/11 teria custado
 tráfego: sem queda visível no total, mas sem série por página para isolar.
 
 **O que a medição trouxe:** o Copilot cita o site (159 vezes); 64% dos
-cliques vêm de três artigos de prova de admissão; um fato errado de IA
-(presencial) aberto em `fatos-errados.md`.
+cliques vêm de três artigos de prova de admissão; seis fatos errados de IA em 22 respostas (presencial, R$ 60, R$ 80 no
+Cálculo I), todos com dado de antes de 18/11, abertos em `fatos-errados.md`.
 
 **Não feito, e por quê:** nenhum texto ou título mudou (aguarda decisão da
 dona do projeto, com a linha de base no relatório); `pendencias-indexacao.md`
-não atualizada (faltou a Cobertura); leitura de IA só em uma superfície (o
-WaveSpeed não oferece busca na web; o Gemini da API foi usado e está marcado
-como linha de base própria).
+não atualizada (faltou a Cobertura); leitura de IA só por API, em duas superfícies (Gemini e GPT mini do WaveSpeed, este com a ferramenta `web_search_preview` e instrução de sistema para pesquisar; só o gateway de LLM tem busca, o `any-llm` não); marcada como linha de base própria, fora da série de interface).
 
 ### Mudanças de 03/12/2026 (Ciclo 2)
 
@@ -1843,3 +1841,10 @@ projeto (tabela com antes, depois e linha de base em
 a Cloudflare Web Analytics entregue desligado, à espera do token. Pendente:
 corpo dos artigos do CEFET-MG e do ENEM, e pedido de indexação das 9 páginas
 alteradas.
+
+### Corpos reescritos, 04/12/2026
+
+CEFET-MG (pós-prova, com o cronograma e a distribuição de questões lidos no
+edital 491/2026) e revisão do ENEM (plano por semana relativa, sem data
+vencida). Títulos e descrições intactos. Detalhes e linha de base em
+[relatorio-ciclo-2-2026-12-03.md](relatorio-ciclo-2-2026-12-03.md).

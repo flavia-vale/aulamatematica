@@ -19,66 +19,77 @@ foi atualizada e as perguntas 5 e 6 ficaram sem resposta.
 
 ## Leitura de IA: o que foi medido e o que não vale
 
-**Medido:** uma superfície, `gemini`, pela API do Gemini com a busca do Google
-ligada, uma consulta por chamada, sem histórico nem memória (a higiene do
-Manual se cumpre por construção). 11 perguntas: 3 do bloco A e 8 do B.
-As seis consultas antigas dos Ciclos 0 e 1 (marca, categoria, lista,
-problema, diferencial, concorrente) continuam no texto exato; entraram
-como A1, B1, B2, B6, B7 e B4. Entraram como linhas novas: A2, A3, B3
-(`quanto custa uma aula particular de matemática`, consulta real do Search
-Console), B5 e B8 (`o que vai cair na prova de matemática do CEFET-MG 2027`,
-a página que o Google mais mostra).
+**Medido:** duas superfícies por API, 11 perguntas cada (3 do bloco A, 8 do B),
+uma consulta por chamada, sem histórico nem memória (a higiene do Manual se
+cumpre por construção). 22 linhas, nenhuma contaminada.
 
-**Não vale como série:** API não é o app. O Gemini do app pode responder
-diferente. Esta é a **linha de base "gemini-api"**; só compara com ela mesma.
-As outras cinco superfícies ficam **não medidas**. Tentei GPT, Claude e
-DeepSeek pelo WaveSpeed: o gateway de LLM (`llm.wavespeed.ai`) não recebe a
-credencial, e o `any-llm` do `api.wavespeed.ai` responde, mas sem busca na web
-(e sem garantia de qual modelo atendeu). O Manual exige busca ligada, então
-essas respostas não entram.
+| Superfície na planilha | Como foi consultada |
+|---|---|
+| `gemini` | `gemini-3.5-flash` pela API do Gemini, com a busca do Google (`googleSearch`) |
+| `chatgpt` | `openai/gpt-5.4-mini` pelo gateway de LLM do WaveSpeed, com a ferramenta `web_search_preview` e uma instrução de sistema para sempre pesquisar (sem ela, a busca só disparava em 4 de 11 consultas, e sem busca a linha não vale) |
 
-### Resultado (11 linhas, 0 contaminadas)
+As seis consultas antigas dos Ciclos 0 e 1 continuam com o texto exato (A1, B1,
+B2, B4, B6, B7). Linhas novas: A2, A3, B3 (`quanto custa uma aula particular de
+matemática`, consulta real do Search Console), B5 e B8 (`o que vai cair na prova
+de matemática do CEFET-MG 2027`, a página que o Google mais mostra). A
+extração das colunas (citou, marcas, tom, fato errado) foi feita por um modelo
+(`gemini-3.5-flash-lite`, temperatura 0); conferi à mão os textos dos fatos
+errados e corrigi uma linha (ChatGPT A3). As respostas completas estão nos dois
+`*-respostas-brutas.json`.
+
+**Não vale como série de interface.** API não é o app: o ChatGPT e o Gemini dos
+aplicativos podem responder diferente, e a instrução de sistema do GPT não
+existe no app. Esta é a **linha de base "API"**; compara só com ela mesma. Faltam
+Perplexity, Google IA, Claude e DeepSeek (não medidos). Os modelos do WaveSpeed
+fora o GPT mini não têm busca na web e ficaram de fora.
+
+### Resultado
 
 | Indicador | Valor |
 |---|---|
-| Presença na jornada (nomeou o site ou a Taciane) | **0 de 8** |
-| Recomendação na jornada | 0 de 8 |
-| Entidade (bloco A, com o nome) | **2 de 3** (A2 e A3); A1 `Aulas de Matemática BH` devolve fichas e plataformas de BH, sem nomear |
-| Site usado como **fonte** sem ser nomeado | **4 de 11** (A1, B3, B7, B8), seis usos no total |
-| Espaço livre (nenhuma marca recomendada) | 3 de 8 |
-| Superprof | 6 de 42 citações da jornada (14%), a marca mais citada, e 4 recomendações |
+| Presença na jornada (nomeou a Taciane ou o site) | **2 de 16**: ChatGPT 2 de 8 (B5 e B7), Gemini 0 de 8 |
+| Recomendação na jornada | 0 de 16 |
+| Entidade (bloco A, com o nome) | 5 de 6 (ChatGPT 3 de 3, Gemini 2 de 3) |
+| Site usado como **fonte** | 14 usos (Gemini 6, ChatGPT 8); a Superprof tem 11 |
+| Perguntas em que a Taciane não aparece em nenhuma superfície | B1, B2, B3, B4, B6, B8 |
+| Participação nas citações (jornada) | Superprof 15%; a Taciane 3% |
+| **Fatos errados** | **6 de 22 respostas** (Gemini 1, ChatGPT 5) |
 
-### Fato errado (registrado em `fatos-errados.md`)
+### Fatos errados (registrados em `fatos-errados.md`)
 
-A2 (`como contratar aula particular ... com a Taciane Andrade`) lista duas
-modalidades, **online e "presencial em Belo Horizonte, até 20 km"**. O
-presencial acabou em 18/11. Todas as cinco fontes dessa resposta são do
-próprio site, e as páginas no ar já dizem "não há aula presencial"
-(conferido por `curl` em 03/12). Hipóteses, nesta ordem: a IA leu uma cópia
-em cache anterior a 18/11; o slug do Superprof ligado em `sameAs` traz
-"presencial-online"; o Perfil do Google ainda diz presencial. Não dá para
-separar com uma leitura. A correção só se declara depois de duas rodadas
-seguidas certas.
+As duas IAs citam o próprio site como fonte e **repetem dados de antes de 18/11**:
 
-O telefone e a aula diagnóstica gratuita saíram corretos. A3 acertou: online,
-cálculo sem preço publicado, valor depois da diagnóstica.
+- **Presencial e raio de 20 km:** Gemini A2; ChatGPT A2 ("Presencial em Belo
+  Horizonte e região, num raio de até 20 km"), A1, B5 e B7 ("online e presencial").
+- **Preço de R$ 60 online e R$ 70 presencial** (o preço de outubro): ChatGPT A1, B5 e B7.
+- **R$ 80 aplicado ao Cálculo I:** ChatGPT A3. A página de Cálculo I não traz
+  preço, e o `llms.txt` pede explicitamente para não aplicar os R$ 80 ao ensino
+  superior. A IA inferiu da home e de `/professor-particular-de-matematica`.
+
+A página no ar está certa: conferi por `curl` (nenhum "raio de", "presencial"
+só como "não há", R$ 80) e os robôs de busca recebem o mesmo HTML. O defeito
+está na **cópia que a ferramenta de busca guarda**. Hipóteses, não separáveis
+com esta leitura: índice do Bing/Google anterior a 18/11 (o ChatGPT usa o índice
+do Bing); `llms.txt` lido antes da mudança; Superprof e Perfil do Google, que
+ainda dizem presencial e R$ 50, ocupando o mesmo espaço.
 
 ### O que a leitura diz para o plano
 
-1. **O site já é lido, mas não é nomeado.** Ele entra como fonte em B3, B7 e
-   B8 sem aparecer no texto da resposta. Nas respostas de lista (B2, B6) só
-   aparecem Superprof, Preply, GetNinjas e fichas, como o `CLAUDE.md` já
-   registrava. É o padrão "cita × recomenda" do Manual: falta o argumento que a
-   IA repete. Nenhuma ação de conteúdo sai de uma linha só (Parte 12, item 8).
-2. **A pergunta de BH (B5) devolveu sem fonte nenhuma** (`fontes` vazio) e sem
-   o site. Coerente com a decisão de 18/11: o site deixou de disputar BH.
-3. **Copilot cita, e muito** (ver o relatório): 159 citações em 21 dias com
-   citação, 86 só do artigo do CEFET-MG.
+1. **O site já é lido e citado, mas com a versão velha.** Isso muda a prioridade:
+   antes de pensar em conteúdo novo para as perguntas em aberto, fazer o Bing e o
+   Google relerem as páginas de 18/11.
+2. **Na pergunta de lista (B2, B6) só aparecem Superprof, Preply, GetNinjas e
+   fichas**, como o `CLAUDE.md` já registrava. Nenhuma ação de conteúdo sai de uma
+   linha só (Parte 12, item 8).
+3. **B5 (BH):** o ChatGPT cita a Taciane como "online ou presencial", ou seja,
+   coloca o site de volta no jogo de BH com dado vencido.
+4. **Copilot cita, e muito:** 159 citações no Bing (ver o relatório), 86 do artigo
+   do CEFET-MG.
 
 ## Pendente desta rodada
 
 - Repetir a leitura nas superfícies de interface (ChatGPT, Gemini app,
-  Perplexity, Claude, DeepSeek), em janela anônima, com a mesma planilha. A
+  Perplexity, Google IA, Claude, DeepSeek), em janela anônima, com a mesma planilha. A
   planilha em branco é `leitura-ia/leitura-ia.csv`: acrescentar linhas com a
   superfície certa.
 - Cobertura do Search Console, planilha de conversas, estado do Perfil do

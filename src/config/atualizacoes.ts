@@ -43,14 +43,14 @@ export const atualizacoes: Record<string, string> = {
   // 09/10: preço novo (online R$ 60, presencial a partir de R$ 70).
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial (título, FAQ e schema sem BH).
-  '/': '2026-11-18',
+  '/': '2026-12-03',
 
   // Criada em 17/09 para o termo sem qualificador. Em 18/09: a nota sobre o
   // DDD do WhatsApp e os artigos novos na leitura relacionada.
   // 09/10: preço novo (online R$ 60, presencial a partir de R$ 70).
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial.
-  '/professor-particular-de-matematica': '2026-11-18',
+  '/professor-particular-de-matematica': '2026-12-03',
 
   // /aulas-particulares-matematica-bh saiu do ar em 18/11/2026 (fim do
   // presencial) e responde 301 para /aulas-de-matematica-online.
@@ -70,14 +70,14 @@ export const atualizacoes: Record<string, string> = {
   // 09/10: artigo da álgebra do 9º ano na leitura relacionada.
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial.
-  '/reforco-escolar-matematica': '2026-11-18',
+  '/reforco-escolar-matematica': '2026-12-03',
 
   // Bloco de leitura relacionada em 16/09. Em 18/09 NÃO mudou: os artigos de
   // prova de admissão são de fundamental e não têm o que fazer aqui.
   // 09/10: preço novo (online R$ 60, presencial a partir de R$ 70).
   // 09/10: artigo de revisão do ENEM 2026 na leitura relacionada.
   // 18/11: preço R$ 80 e fim do presencial.
-  '/enem-matematica': '2026-11-18',
+  '/enem-matematica': '2026-12-03',
 
   // Linha de ensino superior aberta em 17/09. Em 18/09 as sete ganharam o
   // bloco de leitura relacionada com o artigo de Cálculo 1 — a primeira porta

@@ -121,3 +121,41 @@ decisão sobre onde declarar a data.
 4. A leitura de IA, nas outras cinco superfícies, nomeia o site?
 5. Cobertura: quantas das 35 URLs estão indexadas? A lista de
    `pendencias-indexacao.md` ainda está em 06/09.
+
+## Mudanças feitas em 03/12 (decisões 1, 2 e 5 da dona do projeto)
+
+Motivo único: informação vencida visível na busca, não CTR. Linha de base de
+cada página no Search Console de 03/09 a 01/12, para a leitura do Ciclo 3
+(série diária, duas janelas iguais em volta de 03/12).
+
+| Página | Antes | Depois | Linha de base |
+|---|---|---|---|
+| `/blog/matematica-colegio-militar-bh-exame-intelectual` | "4 semanas até o exame de matemática" | "piso de 50% em matemática e plano para a próxima edição" | 399 impressões, 4 cliques, posição 5,95 |
+| `/blog/revisao-matematica-enem-2026-ultimas-semanas` | "o que fazer nas 5 semanas até 15/11" | "plano de 5 semanas, com o que deixar de lado" | 108 impressões, 3 cliques, posição 7,55 |
+| `/blog/matematica-coltec-ufmg-como-preparar` (só a descrição) | "semanas que faltam até 22 de novembro" | "A prova de 2027 foi em 22 de novembro de 2026" | 3.610 impressões, 42 cliques, posição 5,93 |
+
+Também mudaram: o texto do link para a revisão do ENEM (dois artigos e o
+cartão de `/enem-matematica`), o resumo do cartão do Coltec (home,
+professor particular, reforço) e as datas de atualização dessas páginas.
+O Coltec não estava na lista autorizada; entrou por ser o mesmo defeito
+(descrição vencida). Se preferir, reverte-se só essa linha.
+
+**Datas do edital (decisão 5), fontes secundárias; o edital oficial manda:**
+Coltec: prova em 22/11 (edital 1944/2026), resultado final previsto para
+11/12 ([UFMG](https://www.ufmg.br/comunicacao/noticias/institucional/lancado-edital-do-processo-seletivo-para-2027/)).
+CEFET-MG: prova em 29/11 (edital 491/2026), resultado **sem data encontrada**.
+Colégio Militar: resultado final do Exame Intelectual em 11/12.
+
+**Não feito:** os corpos dos artigos do CEFET-MG ("As semanas até 29 de
+novembro") e do ENEM ainda falam como se a prova estivesse por vir. Reescrever
+pede a data oficial de resultado do CEFET-MG, que falta; fica para a próxima
+rodada, junto com a regra `data-vencida`.
+
+**Analytics:** suporte pronto em `Base.astro` e `site.analytics.cloudflareToken`
+(hoje `null`, nenhum script sai). Para ligar: Cloudflare → Web Analytics →
+Add a site → copiar o `token` do `data-cf-beacon` e colar em `site.ts`. Ou,
+sem código, "Automatic setup" no mesmo painel.
+
+**Pedir indexação depois do deploy** (Manual 9.5): os 3 artigos acima, os 2
+de ENEM com link novo, home, `/professor-particular-de-matematica`,
+`/reforco-escolar-matematica` e `/enem-matematica`.

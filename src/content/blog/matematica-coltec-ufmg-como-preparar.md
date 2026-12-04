@@ -1,8 +1,8 @@
 ---
 title: "Matemática do Coltec 2027: o que cai e como preparar"
-description: "A prova do Coltec tem 10 questões de matemática com peso 2 e elimina quem zera. O que o edital cobra, e um plano para as semanas que faltam até 22 de novembro."
+description: "A prova do Coltec tem 10 questões de matemática com peso 2 e elimina quem zera. O que o edital cobra, e um plano de estudo. A prova de 2027 foi em 22 de novembro de 2026."
 publishedAt: 2026-09-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-03
 author: "Taciane Andrade"
 tags: ["coltec", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"

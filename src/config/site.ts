@@ -72,6 +72,17 @@ export const site = {
   },
 
   /**
+   * Cloudflare Web Analytics, sem cookie e sem banner (Manual Base, 7.4).
+   * Pedido em 03/12/2026: o gatilho do funil foi atingido (o artigo do CEFET-MG
+   * soma 5.397 impressões em três meses, sem como ver quem clica no WhatsApp).
+   *
+   * Pegar o token em Cloudflare → Web Analytics → Add a site → o campo `token`
+   * do trecho `data-cf-beacon`. Enquanto for `null`, nenhum script é emitido.
+   * Alternativa sem código: ligar "Automatic setup" no mesmo painel.
+   */
+  analytics: { cloudflareToken: null as string | null },
+
+  /**
    * Preço. Publicado de propósito: já era público no perfil do Superprof e
    * as IAs já o citavam, então não publicar aqui só criava divergência entre
    * canais. Ver docs/leads-organicos/citacao-ia.md.

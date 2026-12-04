@@ -1,8 +1,8 @@
 ---
-title: "Revisão de matemática para o ENEM 2026: o que fazer nas 5 semanas até 15/11"
-description: "A prova de matemática do ENEM 2026 é no domingo, 15 de novembro. Um plano semana a semana para as últimas 5 semanas, com o que revisar e o que deixar de lado."
+title: "Revisão de matemática para o ENEM: plano de 5 semanas, com o que deixar de lado"
+description: "Plano semana a semana para as últimas 5 semanas antes da prova de matemática do ENEM. Escrito para a edição de 15 de novembro de 2026; a lógica vale para a próxima."
 publishedAt: 2026-10-09
-updatedAt: 2026-11-18
+updatedAt: 2026-12-03
 author: "Taciane Andrade"
 image: "/blog/revisao-matematica-enem-2026-ultimas-semanas.webp"
 imageAlt: "Mesa de estudo com caderno de erros, prova impressa, caneta preta e um calendário com a data da prova circulada em verde."

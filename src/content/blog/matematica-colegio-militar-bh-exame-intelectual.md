@@ -1,8 +1,8 @@
 ---
-title: "Colégio Militar de BH: 4 semanas até o exame de matemática"
-description: "O Exame Intelectual dos Colégios Militares é em 18 de outubro e exige 50% dos pontos em matemática. O que dá para fazer com as semanas que restam."
+title: "Colégio Militar de BH: piso de 50% em matemática e plano para a próxima edição"
+description: "O Exame Intelectual dos Colégios Militares exige 50% dos pontos em matemática. O que fazer depois da prova de 18 de outubro e como se preparar para a próxima edição."
 publishedAt: 2026-09-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-03
 author: "Taciane Andrade"
 tags: ["colégio militar", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"

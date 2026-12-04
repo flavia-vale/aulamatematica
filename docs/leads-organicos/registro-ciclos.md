@@ -1810,3 +1810,36 @@ continuam permitidos. `preco-divergente` passou a olhar só o online.
   estou" na linha de estudante de licenciatura (R$ 35 a R$ 60). Com R$ 80 isso
   deixou de ser verdade; o trecho foi retirado.
 - Ensino superior segue sem valor publicado.
+
+---
+
+## Ciclo 2 — 03/12/2026
+
+Relatório em [relatorio-ciclo-2-2026-12-03.md](relatorio-ciclo-2-2026-12-03.md);
+dados em [dados-2026-12-03/](dados-2026-12-03/).
+
+**Números:** 202 cliques, 15.470 impressões, 216 consultas distintas, posição
+6,8 (Ciclo 1: 12, 835, 46, 9,1).
+
+**O que a medição derrubou:** o cluster de contratação não estava mais em
+zero clique (6 cliques). Hipótese de que a mudança de 18/11 teria custado
+tráfego: sem queda visível no total, mas sem série por página para isolar.
+
+**O que a medição trouxe:** o Copilot cita o site (159 vezes); 64% dos
+cliques vêm de três artigos de prova de admissão; um fato errado de IA
+(presencial) aberto em `fatos-errados.md`.
+
+**Não feito, e por quê:** nenhum texto ou título mudou (aguarda decisão da
+dona do projeto, com a linha de base no relatório); `pendencias-indexacao.md`
+não atualizada (faltou a Cobertura); leitura de IA só em uma superfície (o
+WaveSpeed não oferece busca na web; o Gemini da API foi usado e está marcado
+como linha de base própria).
+
+### Mudanças de 03/12/2026 (Ciclo 2)
+
+Três títulos/descrições com data vencida trocados por decisão da dona do
+projeto (tabela com antes, depois e linha de base em
+[relatorio-ciclo-2-2026-12-03.md](relatorio-ciclo-2-2026-12-03.md)). Suporte
+a Cloudflare Web Analytics entregue desligado, à espera do token. Pendente:
+corpo dos artigos do CEFET-MG e do ENEM, e pedido de indexação das 9 páginas
+alteradas.

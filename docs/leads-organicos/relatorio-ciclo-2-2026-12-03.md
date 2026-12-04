@@ -159,3 +159,36 @@ sem código, "Automatic setup" no mesmo painel.
 **Pedir indexação depois do deploy** (Manual 9.5): os 3 artigos acima, os 2
 de ENEM com link novo, home, `/professor-particular-de-matematica`,
 `/reforco-escolar-matematica` e `/enem-matematica`.
+
+## Corpos reescritos em 04/12 (pendência que ficara aberta)
+
+Título e descrição **não mudaram** nos dois artigos; só o corpo, o FAQ e o
+`updatedAt` (04/12).
+
+**`/blog/matematica-cefet-mg-prova-o-que-estudar`** (linha de base: 5.397
+impressões, 84 cliques, posição 6,35). Passou de "faltam sete semanas" para
+pós-prova. A data de resultado que faltava saiu do **próprio edital 491/2026**
+(PDF de 110 páginas, lido em 04/12; a fonte oficial é o portal da Copeve): caderno
+e gabarito preliminar em 30/11 depois das 20h, recursos até 01/12, gabarito
+definitivo em 03/12, resultado preliminar em 10/12, final em 15/12, matrícula
+em janeiro de 2027. Entraram também fatos do edital que o artigo não tinha:
+**15 das 50 questões são de matemática**, a matemática é o 2º critério de
+desempate, a eliminação por 20% da pontuação máxima (item 13.1) e a lista de
+espera (item 17.8). Seções novas: calendário depois da prova, peso da
+matemática, "se o seu filho já fez a prova" (as buscas `caderno de prova cefet
+2027`, 182 impressões, e `prova cefet 2027` são de gente pós-prova) e "para
+quem presta a próxima seleção". FAQ: saiu "dá para preparar nas semanas que
+faltam?", entraram resultado, o que fazer agora, lista de espera e quando
+começar. Hipótese a medir: as impressões de `caderno/prova cefet 2027` viram
+clique agora que o texto responde ao pós-prova.
+
+**`/blog/revisao-matematica-enem-2026-ultimas-semanas`** (linha de base: 108
+impressões, 3 cliques, posição 7,55). Virou plano por semana relativa ao
+segundo domingo, com as datas de 2026 marcadas como exemplo da edição. O
+Inep não tinha divulgado o calendário do ENEM 2027 (busca em 04/12; a
+fonte secundária diz "até 25/11"); o texto manda conferir o edital e não
+afirma data. Por isso o plano continua útil e sem prazo vencido.
+
+**Ainda aberto:** a regra `data-vencida` do `check-conteudo.mjs`; ela teria
+pegado os dois defeitos. Pedir indexação do CEFET-MG e do ENEM (e dos dois
+artigos que linkam o ENEM) depois do deploy.

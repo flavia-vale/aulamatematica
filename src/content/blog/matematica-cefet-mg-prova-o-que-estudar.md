@@ -2,29 +2,50 @@
 title: "Matemática do CEFET-MG: o que estudar para 2027"
 description: "A seleção do CEFET-MG para 2027 é fase única, com 2.174 vagas e um caderno só, de cinco matérias. O que isso muda no jeito de estudar matemática."
 publishedAt: 2026-09-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-04
 author: "Taciane Andrade"
 tags: ["cefet-mg", "prova de admissão", "ensino fundamental", "belo horizonte"]
-readingTime: "8 min"
+readingTime: "9 min"
 precoVigencia: "2026-11"
 faq:
+  - q: "Quando saem o gabarito e o resultado da seleção do CEFET-MG 2027?"
+    a: "Pelo Edital nº 491/2026: o caderno de provas e o gabarito preliminar saíram a partir das 20h de 30 de novembro; recursos contra questões e gabarito, até 1º de dezembro; gabarito definitivo em 3 de dezembro; resultado preliminar em 10 de dezembro, depois das 20h; resultado final em 15 de dezembro, depois das 20h, sem recurso. Mudanças de data são publicadas no portal da Copeve, que vale mais do que este texto."
+  - q: "Meu filho fez a prova. O que fazer agora, antes do resultado?"
+    a: "Baixar o caderno e o gabarito no portal da Copeve, refazer as 15 questões de matemática e anotar, em cada erro, se foi conteúdo, conta, leitura, tempo ou chute. Isso diz o que ele precisa fechar antes do ensino médio, tenha passado ou não, e é o melhor ponto de partida para uma nova tentativa."
+  - q: "Se não for convocado na primeira chamada, ainda há chance?"
+    a: "O edital prevê chamadas adicionais a partir de uma lista de espera, formada pelos candidatos excedentes que manifestarem interesse (itens 17.8 e seguintes). Como se manifestar, e em que prazo, está na Seção 18 do edital e no portal da Copeve; não deixe isso para depois do resultado."
   - q: "Estudar para o CEFET-MG serve para o Coltec também?"
     a: "Em grande parte sim, porque as duas cobram a matemática do fundamental e as datas não colidem. O que não se transfere é o treino de formato: as duas provas têm estruturas e pesos diferentes, e a estratégia de prova precisa ser treinada em cada uma. Escrevi sobre a do Coltec em Matemática do Coltec 2027."
   - q: "Meu filho estuda em escola pública. Tem reserva de vagas?"
     a: "Os editais das instituições federais preveem reserva. As regras, os percentuais e a documentação mudam de edital para edital, e é no edital do ano que isso precisa ser lido — não em resumo de site nenhum, inclusive este."
-  - q: "Dá para preparar nas semanas que faltam até a prova?"
-    a: "Dá, se a base estiver razoável e o aluno fizer as listas entre as aulas. Se o diagnóstico encontrar lacunas em vários anos, dá para uma preparação honesta, não completa — e saber disso em outubro é muito melhor que descobrir em novembro."
+  - q: "Quando começar a estudar para a próxima seleção?"
+    a: "Quanto antes o diagnóstico, melhor, porque ele decide se o primeiro semestre é para fechar base ou para treinar prova. Com o ano pela frente, dá para fazer as duas coisas em sequência; com poucas semanas, só uma. A data do próximo edital ainda não está definida."
   - q: "A aula é online?"
     a: "É. A aula é individual, ao vivo por videochamada, e funciona desde que tenha lista entre uma e outra. Atendo alunos de qualquer cidade do Brasil."
   - q: "Quanto custa?"
     a: "Aula online de 50 minutos: R$ 80. Pacote mensal com desconto para frequência semanal. A aula diagnóstica de 30 minutos é gratuita."
 ---
 
-**Resposta direta:** a seleção do CEFET-MG para 2027 acontece em **fase única**, com um caderno único de questões objetivas de cinco matérias — português e literatura, matemática, ciências, geografia e história. As inscrições foram até **5 de outubro de 2026**, e a data prevista da prova é **29 de novembro**. São 2.174 vagas, distribuídas entre nove campi. A consequência prática para o estudo: aqui não existe uma prova de matemática isolada para treinar, existe **uma prova de resistência de três horas em que a matemática é uma parte** — e é isso que o plano de estudo precisa levar em conta.
+**Resposta direta:** a seleção do CEFET-MG para 2027 foi em **fase única**, com um caderno único de **50 questões objetivas** de cinco matérias — português e literatura, matemática, ciências, geografia e história —, aplicado no **domingo, 29 de novembro de 2026**, à tarde, em três horas. A matemática teve **15 das 50 questões**, 30% da nota. O resultado preliminar sai em **10 de dezembro** e o final em **15 de dezembro**, ambos depois das 20h, segundo o Edital nº 491/2026. A consequência prática para quem estuda: aqui não existe uma prova de matemática isolada para treinar, existe **uma prova de resistência de três horas em que a matemática é uma parte** — e é isso que o plano de estudo precisa levar em conta.
+
+## O calendário depois da prova
+
+Do Edital nº 491/2026, na ordem em que as datas acontecem:
+
+| Data | O que o edital prevê |
+|---|---|
+| 29 de novembro (domingo) | Prova, à tarde, três horas |
+| 30 de novembro, a partir das 20h | Caderno de provas e gabarito preliminar no portal da Copeve |
+| Até 1º de dezembro, 23h59 | Recursos contra questões e gabarito |
+| 3 de dezembro | Resultado dos recursos e gabarito definitivo |
+| 10 de dezembro, depois das 20h | Resultado preliminar, com a nota global, a nota por prova e a posição do candidato |
+| Até 11 de dezembro, 23h59 | Recurso contra o resultado preliminar |
+| 15 de dezembro, depois das 20h | Resultado final, sem recurso |
+| Janeiro de 2027 | Matrícula presencial dos convocados |
+
+Se houver vaga sobrando depois da primeira chamada, o edital prevê chamadas adicionais a partir de uma lista de espera, formada por quem manifestar interesse. Datas e regras podem ser alteradas por aviso da Copeve: o portal vale mais do que este texto.
 
 ## Os números da seleção de 2027
-
-Do Edital nº 491/2026, que regulamenta o processo:
 
 | Item | O que diz o edital |
 |---|---|
@@ -33,12 +54,16 @@ Do Edital nº 491/2026, que regulamenta o processo:
 | Inscrições | 1º de agosto a 5 de outubro de 2026, pelo portal da Copeve |
 | Taxa | R$ 75, com pagamento até 6 de outubro |
 | Isenção | Pedido de 1º de agosto a 15 de setembro de 2026 |
-| Prova | Fase única, objetiva; data prevista em 29 de novembro (domingo) |
-| Matérias | Língua Portuguesa e Literatura Brasileira, Matemática, Ciências, Geografia e História |
-
-A data da prova é **prevista**, não definitiva — confira no portal da Copeve e no edital antes de montar cronograma em cima dela. O mesmo vale para a distribuição de questões por matéria, que muda entre edições e precisa ser lida no edital do ano.
+| Prova | Fase única, objetiva, 50 questões de 1 ponto cada, 3 horas |
+| Questões por matéria | Português e Literatura 15, Matemática 15, Ciências 8, História 6, Geografia 6 |
 
 Vale registrar uma coisa que quase ninguém nota na hora de escolher: a modalidade **Integrada** junta ensino médio e curso técnico, e é a que a maioria das famílias quer quando fala "CEFET". As outras duas — Concomitância Externa e Subsequente — pressupõem que o aluno já está no médio ou já o concluiu. Errar isso na inscrição custa o processo inteiro.
+
+## Como a matemática pesa na classificação
+
+A nota global é a soma dos pontos das cinco provas, e a classificação segue a ordem decrescente dessa nota. Como português e matemática têm 15 questões cada, os dois pesam o mesmo. Em caso de empate, o edital desempata primeiro pela maior nota em Língua Portuguesa e Literatura e, em seguida, pela maior nota em **Matemática**. Também há eliminação: o edital elimina o candidato que não alcançar 20% da pontuação máxima indicada no Quadro IV (item 13.1) — leia o item no edital para ver como ele se aplica ao seu caso.
+
+A matemática cobrada segue a Matriz de Referência do Anexo V, construída sobre a BNCC dos anos finais do ensino fundamental (36 habilidades no total). Isso diz o território, mas não a proporção de cada assunto: ela muda de uma edição para outra, e o jeito de descobri-la é resolver provas anteriores.
 
 ## O que muda por ser fase única, com caderno único
 
@@ -61,16 +86,25 @@ O conteúdo é a matemática do ensino fundamental — o mesmo território das o
 
 E a parte que não é conteúdo: **resolver provas anteriores do próprio CEFET-MG**, cronometradas, com o caderno completo. Não a prova de matemática recortada — o caderno inteiro. É o único jeito de descobrir onde a sua atenção cai, e a partir disso decidir em que ordem você vai resolver no dia.
 
-## A reta final: as semanas até 29 de novembro
+## Se o seu filho já fez a prova
 
-Com a prova prevista para 29 de novembro, quem está lendo isto em outubro tem cerca de sete semanas. É tempo para um plano sério, desde que o plano escolha. A divisão que eu uso:
+Enquanto o resultado não sai, há uma coisa útil a fazer, e ela vale tenha ele passado ou não:
 
-| Semanas | Foco |
+1. **Baixar o caderno e o gabarito** no portal da Copeve.
+2. **Refazer as 15 questões de matemática**, sem olhar a resolução, e conferir com o gabarito.
+3. **Classificar cada erro** em uma de cinco causas: não sabia o conteúdo, errou a conta, leu o enunciado errado, faltou tempo ou chutou.
+
+Na maior parte dos alunos que eu acompanho, boa parte dos erros não é "não sabia": é conta, leitura e tempo. O erro de conteúdo, quando aparece, costuma vir de uma lacuna de anos anteriores, e é essa que importa antes do primeiro ano do ensino médio. Os testes de um minuto para achá-la estão em [as seis lacunas de matemática do fundamental](/blog/lacunas-de-matematica-do-fundamental).
+
+## Para quem presta a próxima seleção
+
+O edital de 2027 é datado de 15 de julho de 2026, e as inscrições correram de 1º de agosto a 5 de outubro. A data do próximo edital ainda não está definida; se o calendário se repetir, ele sai no meio de 2027, e é no portal da Copeve que isso aparece primeiro. Quem já sabe que vai prestar tem o ano inteiro, e o que eu faço com esse tempo, em três fases:
+
+| Fase | Foco |
 |---|---|
-| 1 e 2 | uma prova anterior completa do CEFET-MG, cronometrada, e a lista dos erros por assunto |
-| 3 e 4 | os dois ou três assuntos que mais apareceram nos erros, com muita questão em texto |
-| 5 e 6 | um caderno completo por semana, no tempo da prova, treinando a ordem de resolução |
-| 7 | só revisar os próprios erros, exercício leve e descanso na véspera |
+| Até o edital | diagnóstico e fechamento de base: frações, porcentagem, proporção e equação do 1º grau, as lacunas que se escondem dentro das outras questões |
+| Do edital em diante | provas anteriores do CEFET-MG, cronometradas, e a tabela de erros por assunto |
+| Últimas sete semanas | semanas 1 e 2: uma prova completa e a lista de erros; 3 e 4: os dois ou três assuntos que mais apareceram; 5 e 6: um caderno completo por semana, no tempo da prova; 7: só os próprios erros, exercício leve e descanso na véspera |
 
 O ponto em que a maior parte dos alunos de 9º ano perde questão nesta prova é a álgebra dentro do problema em texto: montar a equação, não resolver.
 
@@ -84,6 +118,6 @@ Um teste de cinco perguntas para saber onde o aluno está nessa parte, e o hábi
 
 Eu começo por 30 minutos de diagnóstico, gratuitos: questões no estilo da prova, uma por tema, para descobrir **quais lacunas dos anos anteriores estão ativas**. É comum encontrar um aluno de 9º ano que erra a questão de área por causa da fração no meio da conta, não por causa da geometria. Quem estuda geometria nesse caso está resolvendo o problema errado.
 
-Do diagnóstico sai a única decisão que importa no começo: fechar base antes, ou ir direto para o treino no formato da prova. Com a prova prevista para o fim de novembro, o tempo é suficiente para um plano sério, e curto o bastante para não caber erro de rota.
+Do diagnóstico sai a única decisão que importa no começo: fechar base antes, ou ir direto para o treino no formato da prova. Com o ano pela frente, dá para fazer as duas coisas em sequência; com poucas semanas, só uma, e saber qual antes de começar evita o erro de rota.
 
 Para saber de quantas aulas o seu caso precisa antes de decidir qualquer coisa, a [aula diagnóstica gratuita](/contato) responde isso em 30 minutos.

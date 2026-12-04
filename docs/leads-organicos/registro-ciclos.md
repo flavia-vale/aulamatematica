@@ -1843,3 +1843,10 @@ projeto (tabela com antes, depois e linha de base em
 a Cloudflare Web Analytics entregue desligado, à espera do token. Pendente:
 corpo dos artigos do CEFET-MG e do ENEM, e pedido de indexação das 9 páginas
 alteradas.
+
+### Corpos reescritos, 04/12/2026
+
+CEFET-MG (pós-prova, com o cronograma e a distribuição de questões lidos no
+edital 491/2026) e revisão do ENEM (plano por semana relativa, sem data
+vencida). Títulos e descrições intactos. Detalhes e linha de base em
+[relatorio-ciclo-2-2026-12-03.md](relatorio-ciclo-2-2026-12-03.md).

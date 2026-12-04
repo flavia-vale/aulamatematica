@@ -11,9 +11,9 @@ dado antes de estratégia). Fontes desta rodada e o que cada uma pode afirmar:
 | Planejador e Trends de 09/10 | 09/10 | volume anual e intenção | sazonalidade: os exports vieram sem série mensal e o Trends achatado pelo ENCCEJA |
 | Leitura de IA (Gemini e GPT mini, API) | 03/12 | o que as IAs repetem do site | série comparável com a interface |
 
-**Lacuna que continua aberta:** não há medição de sazonalidade de dezembro a
-março. Toda afirmação de calendário abaixo é **hipótese**. A coleta no Trends
-por biblioteca foi bloqueada nesta sessão; ver "O que falta" no fim.
+**Lacuna que continuava aberta:** sazonalidade de dezembro a março. As
+afirmações de calendário da seção 3 são hipótese; a seção 4 testa as duas. Atualização do mesmo dia: a Flávia
+exportou o Trends de 5 anos; ver seções 4 e 5.
 
 ## 1. O que o Search Console diz (3 meses, 15.470 impressões, 202 cliques)
 
@@ -74,40 +74,72 @@ Lido nas 30 sementes. Só entra o que muda uma decisão.
 | # | Frente | Evidência | Hipótese declarada | Custo | O que mede |
 |---|---|---|---|---|---|
 | 1 | **Converter o que já está na posição 6–8 e não clica**: `quanto-custa...` (1.407 impr.), `recuperacao...fim-do-ano` (1.139 impr.), `professor-particular...` (17 cliques/561 impr.) | SC 03/12: posição ≤ 8, CTR 0,3–0,5% | título/descrição fracos para o clique, não o ranking | baixo: título e descrição de 2 páginas | clique/impressão em 30 dias |
-| 2 | **Recuperação e volta às aulas (jan–mar)** como frente sazonal | autocompletar por série; artigo já na pos. 5,9 | demanda de dependência e recuperação de verão existe em dez–fev | médio: 1–2 artigos por série | impressão e conversa de jan a mar |
-| 3 | **Cálculo 1 no início do semestre (fev–mar)** | frases próprias no autocompletar; `calculo-1-ufmg-puc-minas` com 139 impr. e 4 cliques (2,88%) | início de semestre UFMG/PUC concentra a busca | baixo: o artigo e a página já existem | idem |
+| 2 | ~~Recuperação em jan–mar~~ → **recuperação até ~20/12** (Trends: janeiro e fevereiro zero) | autocompletar por série; artigo na pos. 5,9; pico de dezembro 5 anos seguidos | a janela é agora, não em janeiro | baixo: título e descrição do artigo existente | clique/impressão até 20/12 |
+| 3 | **Cálculo 1** (demanda contínua, sem pico) | frases próprias no autocompletar; artigo com 139 impr. e 4 cliques (2,88%); Trends plano | não há janela; vale pelo nível estável | baixo | conversa por impressão |
 | 4 | **Admissão 2027 (CEFET, Coltec, Colégio Militar) como ativo de longo prazo** | 130 de 202 cliques; os três artigos têm resultado, edital e "próxima edição" | a demanda volta quando o edital sair; o ativo é o artigo que já ranqueia | quase zero agora, manter atualizado | impressão a partir de edital |
 | 5 | **Deixar de investir em material gratuito** (`matemática 6 ano exercícios`, `como estudar matemática sozinho`) | autocompletar: pdf/gratuito; SC: 3 cliques em 155 impr. | volume alto sem intenção | — | confirma linha congelada |
 | 6 | **Fora do site**: ficha do Google e indicação | `plano-maquina-de-alunos-2026-10-09.md` | o gargalo é o clique/confiança, não o conteúdo | depende da dona | conversa por impressão |
 
 Frente 1 é a primeira porque é a única com dado de campo atual: posição já
-conquistada, clique zero. As frentes 2 e 3 dependem da sazonalidade que ainda
-não foi medida: antes de escrever artigo novo, medir (ver abaixo).
+conquistada, clique zero. A sazonalidade foi medida na seção 4: a frente 2 virou
+urgente (janela até ~20/12) e a 3 perdeu o pico.
 
 Regra do projeto: título e descrição **só mudam com dado do Search Console**; a
 frente 1 tem o dado, e a decisão de mudar é da Flávia (o risco declarado é o
 mesmo dos relatórios anteriores: uma amostra de 30 dias).
 
-## 4. O que falta para decidir 2 e 3 (e como obter)
+## 4. Trends de 5 anos (exportado pela Flávia em 04/12, `dados-2026-12-04/upload/`)
 
-1. **Série mensal de 5 anos no Trends** para `recuperação de matemática`,
-   `aula particular de matemática`, `cálculo 1`, `prova de recuperação`, com
-   Brasil e MG. A coleta por `pytrends` foi bloqueada pelo classificador de
-   permissões desta sessão (instalação de pacote); nada foi contornado.
-   Alternativa sem instalação: a Flávia exporta no próprio Trends (5 anos,
-   Brasil, uma consulta por vez, CSV) e coloca em `dados-2026-12-04/trends/`.
-2. **Planejador de Palavras-chave com as sementes abaixo**, exportado com a
-   coluna mensal marcada (os exports de 09/10 vieram sem ela).
-   Sementes: `recuperação de matemática`, `aula particular de cálculo`,
-   `aula de matemática online`, `reforço escolar matemática`,
-   `quanto custa aula particular de matemática`.
+Uma consulta com os três termos juntos, Brasil, 04/12/2021 a 04/12/2026, série
+semanal. Limite do método: o Trends normaliza os três pelo maior (`cálculo 1`),
+então `recuperação` e `aula particular` aparecem em escala 0–35 e com muitos
+zeros. Serve para o **formato** do calendário, não para volume.
+
+| Termo | Formato da série | Leitura |
+|---|---|---|
+| `recuperação de matemática` | Pico em dezembro **todo ano**: semanas de 04–11/12 valem 23–34, novembro 6–11, e **janeiro e fevereiro zero** (2022 a 2026) | A janela é de 25/11 a ~20/12 e **está aberta agora**. A hipótese de recuperação em janeiro e fevereiro **foi derrubada** |
+| `aula particular de matemática` | Praticamente zero em todas as semanas (máx. 11, uma vez em 02/2026) | Termo genérico quase invisível ao lado de `cálculo 1`: confirma o piso já medido |
+| `cálculo 1` | Contínuo: 47–100 em todos os meses; janeiro 47, março 100, setembro 99, novembro 98, dezembro 57. Média das últimas 52 semanas 69 contra 62 nas 52 anteriores | **Sem sazonalidade forte.** Demanda de base, levemente acima do ano anterior, com leve queda em dez–jan |
+
+Termos relacionados (Top):
+- `recuperação de matemática`: `prova de matemática`, `prova de recuperação`,
+  `avaliação de recuperação`, `atividade de matemática`. É busca por prova e
+  material; `como passar na recuperação de matemática` sobe 110%.
+- `aula particular de matemática`: `professor particular de matemática` e
+  `professor de matemática` (100), `aula particular de matematica` (47). O
+  resto são enunciados de exercício colados na busca: ruído.
+- `cálculo 1`: `cálculo 1 pdf` (96), `cálculo stewart`, `james stewart`,
+  `integral`, `limite`. Quem busca quer livro e material, não professor. O
+  resto também é enunciado de exercício.
+
+## 5. O que muda nas frentes (por causa do Trends)
+
+- **Frente 2 passa de "recuperação em jan–mar" a "recuperação agora".** A janela
+  fecha por volta de 20/12. O artigo `recuperacao-de-matematica-fim-do-ano` está
+  na posição 5,9 com 0,53% de clique: se título e descrição forem mudados, é
+  nesta semana e na próxima. Depois de 20/12 a mudança fica para o ano seguinte
+  (a série mostra que o pico se repete).
+- **Frente 3 (Cálculo 1 em fev–mar) perde a premissa de pico.** A demanda é
+  contínua, então não há urgência de calendário; o argumento a favor é só o
+  nível estável. Mantém prioridade baixa e custo baixo.
+- O Trends não mede o que o Search Console mostra: ranquear em `cálculo 1 pdf`
+  traria visita de material, não lead. Meta de cálculo continua sendo a
+  consulta de contratação (`aula particular de cálculo`), de volume pequeno.
+
+## 6. O que ainda falta
+
+1. **Planejador com a coluna mensal** (sementes: `recuperação de matemática`,
+   `aula particular de cálculo`, `aula de matemática online`, `reforço escolar
+   matemática`, `quanto custa aula particular de matemática`). Dá o volume que
+   o Trends não dá.
+2. **Trends de `recuperação de matemática` sozinho**, para tirar a escala do
+   `cálculo 1` e confirmar o pico de dezembro.
 3. **Cobertura (índice)** do Search Console e a planilha de conversas do
    WhatsApp: sem elas não dá para medir lead real por frente.
 
-## 5. O que esta rodada não prova
+## 7. O que esta rodada não prova
 
 - O autocompletar não traz volume; a ordem das sugestões não é ranking de busca.
 - 202 cliques e 216 consultas visíveis: amostra pequena, e as consultas
   anonimizadas escondem a maior parte do clique.
-- O calendário de dezembro a março é hipótese: é o que se sabe de calendário
-  escolar e universitário, não o que se mediu neste site.
+- O Trends mede interesse relativo, normalizado pelo maior termo da consulta.

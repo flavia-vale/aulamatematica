@@ -1848,3 +1848,15 @@ CEFET-MG (pós-prova, com o cronograma e a distribuição de questões lidos no
 edital 491/2026) e revisão do ENEM (plano por semana relativa, sem data
 vencida). Títulos e descrições intactos. Detalhes e linha de base em
 [relatorio-ciclo-2-2026-12-03.md](relatorio-ciclo-2-2026-12-03.md).
+
+## 04/12/2026 — Levantamento de mercado pós-ENEM/Coltec
+
+- **Derrubado por dado:** a hipótese "recuperação de matemática tem demanda em
+  janeiro e fevereiro". O Trends de 5 anos (Brasil, semanal) mostra pico em
+  dezembro todo ano (semanas de 04–11/12) e zero em janeiro e fevereiro
+  (2022–2026). Limite: série normalizada pelo `cálculo 1`, válida só para o
+  formato do calendário. A janela de recuperação é de ~25/11 a ~20/12.
+- **Confirmado:** `aula particular de matemática` é quase invisível no Trends
+  ao lado de `cálculo 1`, que tem demanda contínua (47–100 em todos os meses,
+  sem sazonalidade forte) e relacionados de material (`pdf`, `stewart`).
+- Detalhe e frentes: `levantamento-mercado-2026-12-04.md`.

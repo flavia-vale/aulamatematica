@@ -147,7 +147,15 @@ export const mantenedorSchema = {
   // dela, com o nome dela, o que satisfaz a condição de `sameAs` acima.
   sameAs: [site.mantenedor.linkedin],
   description:
-    'Fundadora do Espelha Grupos. Mantém este site: conteúdo, tecnologia e publicação. Não dá as aulas.',
+    'Fundadora da FV TECH e do Espelha Grupos. Mantém este site: conteúdo, tecnologia e publicação. Não dá as aulas.',
+  // A empresa entra só como vínculo da mantenedora, nunca como o negócio do
+  // site: quem dá as aulas e publica é a professora (`publisher` acima).
+  worksFor: {
+    '@type': 'Organization',
+    name: site.mantenedor.empresa.nomeFantasia,
+    legalName: site.mantenedor.empresa.razaoSocial,
+    taxID: site.mantenedor.empresa.cnpj,
+  },
 };
 
 /**

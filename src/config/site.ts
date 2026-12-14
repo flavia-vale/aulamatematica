@@ -29,6 +29,15 @@ export const site = {
   mantenedor: {
     name: 'Flávia Vale',
     linkedin: 'https://www.linkedin.com/in/flaviavale/',
+    /**
+     * A empresa pela qual a Flávia presta o serviço (CNPJ aberto em
+     * 14/12/2026). O site é da professora; a FV TECH é quem fez e mantém.
+     */
+    empresa: {
+      razaoSocial: 'FV TECH LTDA',
+      nomeFantasia: 'FV TECH',
+      cnpj: '70.625.447/0001-31',
+    },
   },
   contact: {
     whatsappRaw: '5532999993956',

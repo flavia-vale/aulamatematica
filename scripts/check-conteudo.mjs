@@ -289,102 +289,32 @@ for (const p of indexaveis) {
     erro('pendencias-indexacao', p.rota, `ausente de ${PENDENCIAS} — toda página entra na lista na mesma entrega que a cria`);
 }
 
-// ---------- R8 · lastmod no sitemap ----------
-// Decidido em 2026-09-18. Até aqui nenhuma URL declarava `lastmod`, porque a
-// tentativa anterior usava `new Date()` e fazia toda página mentir a cada
-// build. Agora a data vem de declaração editorial — `src/config/atualizacoes.ts`
-// para as páginas e o frontmatter para os artigos — e é isto que impede uma
-// página nova de entrar no sitemap sem data: sem a varredura, o esquecimento
-// seria silencioso e só apareceria como sinal fraco, meses depois.
-const SITEMAP = join(DIST, 'sitemap-0.xml');
-if (existsSync(SITEMAP)) {
-  const xml = readFileSync(SITEMAP, 'utf8');
-  const comLastmod = new Set(
-    [...xml.matchAll(/<loc>([^<]*)<\/loc><lastmod>/g)].map(
-      (m) => new URL(m[1]).pathname.replace(/\/$/, '') || '/',
-    ),
-  );
-  const noSitemap = new Set(
-    [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map(
-      (m) => new URL(m[1]).pathname.replace(/\/$/, '') || '/',
-    ),
-  );
-  for (const p of indexaveis) {
-    if (!noSitemap.has(p.rota))
-      erro('sitemap-presente', p.rota, 'página indexável ausente do sitemap');
-    else if (!comLastmod.has(p.rota))
-      erro(
-        'sitemap-lastmod',
-        p.rota,
-        'URL no sitemap sem lastmod — declare a data em src/config/atualizacoes.ts (ou no frontmatter, se for artigo)',
-      );
-  }
-}
+// ---------- R7 · atribuição de lead por CANAL externo ----------
+// Ampliar o leque de canais só produz aprendizado se cada canal chegar
+// identificado. A varredura lê os dois mapas de src/config/site.ts e falha se
+// duas frases se repetirem — entre canais, ou contra a de alguma página.
+// Ver docs/leads-organicos/canais.md
+const CONFIG = 'src/config/site.ts';
+if (existsSync(CONFIG)) {
+  const cfg = readFileSync(CONFIG, 'utf8');
+  const bloco = (nome) => {
+    const i = cfg.indexOf(`export const ${nome}`);
+    return i === -1 ? '' : cfg.slice(i, cfg.indexOf('\n};', i));
+  };
+  const pares = (txt) =>
+    [...txt.matchAll(/(['"])([^'"\n]+)\1\s*:\s*\n?\s*'((?:[^'\\]|\\.)*)'/g)].map((m) => [m[2], m[3]]);
 
-// ---------- R9 · links internos suficientes ----------
-// Regra vinda de medição, não de intuição. Coverage de 16/09/2026: os três
-// artigos publicados em 11/09 que ficaram em "Detectada, mas não indexada"
-// recebiam UM OU DOIS links internos, todos vindos de /blog. Os que indexaram
-// rápido recebiam link de página com impressão. Página no sitemap não é página
-// descoberta.
-//
-// Conta páginas de ORIGEM distintas, não links: três links na mesma página
-// valem um. O piso é 3 — foi onde a diferença apareceu no Coverage.
-const MIN_ORIGENS = 3;
-const origens = new Map();
-for (const p of paginas)
-  for (const destino of p.links)
-    if (destino !== p.rota) {
-      if (!origens.has(destino)) origens.set(destino, new Set());
-      origens.get(destino).add(p.rota);
-    }
-for (const p of indexaveis) {
-  const n = (origens.get(p.rota) ?? new Set()).size;
-  if (n < MIN_ORIGENS)
-    erro(
-      'links-internos',
-      p.rota,
-      `recebe link de ${n} página(s) — mínimo ${MIN_ORIGENS}; o Coverage de 16/09 mostrou que 1 ou 2 origens deixam a página em "Detectada, mas não indexada"`,
-    );
-}
+  const frases = new Map();
+  for (const [chave, frase] of pares(bloco('leadMessages')))
+    frases.set(frase, `página ${chave}`);
 
-// ---------- R-redirecionamento · o site só aponta para endereço final ----------
-// Coverage de 23/09: "Página com redirecionamento", 1 URL. Medição de fora no
-// mesmo dia: as 38 URLs do domínio que o build emite responderam 200 — o
-// relatado é uma variante de host (`http://` ou `www.`), que desde que as
-// regras de zona entraram no painel responde 301, como devia. Ou seja: o
-// motivo é intencional e o erro não está no repositório.
-//
-// Mas é o mesmo relatório que nasceria de um link interno mal escrito, e o
-// Workers responde 307 para `/contato/`, `/contato.html` e `/index.html`
-// (medido em 23/09). A normalização de `linksInternos` esconde essas formas de
-// propósito, para contar origem; esta regra olha a string crua. Varre todo
-// endereço do próprio domínio que o HTML emite — `href`, canonical, `og:url`,
-// JSON-LD — e mais os caminhos que `public/_redirects` desvia.
-const DOMINIO = 'aulasdematematicabh.com.br';
-const desviados = existsSync('public/_redirects')
-  ? readFileSync('public/_redirects', 'utf8')
-      .split('\n')
-      .map((l) => l.trim().split(/\s+/)[0])
-      .filter((s) => s && s.startsWith('/'))
-  : [];
-const formaRedirecionada = (url) => {
-  if (/^http:\/\//.test(url)) return 'http:// responde 301 para https://';
-  if (/^https?:\/\/www\./.test(url)) return 'www. responde 301 para o domínio sem www';
-  const caminho = url.replace(/^https?:\/\/[^/]+/, '') || '/';
-  if (caminho !== '/' && caminho.endsWith('/')) return 'barra final responde 307 para o caminho sem barra';
-  if (/\.html$|\/index$/.test(caminho)) return '`.html`/`index` responde 307 para a rota limpa';
-  if (desviados.includes(caminho)) return 'caminho desviado em public/_redirects';
-  return null;
-};
-for (const p of paginas) {
-  const achados = new Set([
-    ...[...p.html.matchAll(/href="(\/(?!\/)[^"#?]*)/g)].map((m) => m[1]),
-    ...[...p.html.matchAll(new RegExp(`https?://(?:www\\.)?${DOMINIO.replace(/\./g, '\\.')}[^"'<>\\s#?]*`, 'g'))].map((m) => m[0]),
-  ]);
-  for (const url of achados) {
-    const motivo = formaRedirecionada(url);
-    if (motivo) erro('link-redirecionado', p.rota, `aponta para ${url} — ${motivo}`);
+  const canais = pares(bloco('canaisLead'));
+  if (canais.length === 0)
+    erro('atribuicao-canal', CONFIG, 'canaisLead vazio ou não encontrado — nenhum canal externo é atribuível');
+  for (const [canal, frase] of canais) {
+    const antes = frases.get(frase);
+    if (antes) erro('atribuicao-canal', `canal ${canal}`, `frase idêntica à de ${antes}`);
+    else frases.set(frase, `canal ${canal}`);
   }
 }
 

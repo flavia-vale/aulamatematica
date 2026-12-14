@@ -52,6 +52,7 @@ e várias hipóteses já derrubadas por dado.
 | `citacao-ia.md` | Fase 3: 28 medições de citação por IA, com a síntese |
 | `citacao-ia-planilha.csv` | Os dados brutos das 28 medições |
 | `concorrentes.md` | Lista de concorrentes citados pelas IAs + preços de mercado |
+| **`canais.md`** | **Onde a demanda é atendida hoje: os canais fora do site, com veredito e critério de morte** |
 | `funil.md` | Como a atribuição de lead funciona sem backend |
 | **`plano-aceleracao.md`** | **Leitura do Search Console de 11/09 e o plano de 4 trilhas** |
 | **`diagnostico-externo-2026-09-18.md`** | **Auditoria externa de 18/09: o que entrou, o que foi recusado e com qual evidência, e o que depende da dona do projeto** |
@@ -184,6 +185,23 @@ no `creator`/`maintainer` do `WebSite` — **nunca na bio da professora**.
 Misturar as duas pessoas na mesma bio derruba a confiança que a página
 constrói, e é um erro fácil de cometer.
 
+## Canais (levantamento de 2026-09-06)
+
+O site **não é o canal desta operação — é a prova.** Em 28 medições de citação
+por IA, zero apontaram para ele; a ficha do Google Business Profile ranqueia em
+primeiro e o Superprof é o único ativo que as IAs citam. O plano completo, com
+os cinco critérios de avaliação e um critério de morte por canal, está em
+**`docs/leads-organicos/canais.md`**. Resumo dos vereditos:
+
+- **Faixa 1, gratuita e imediata:** Google Business Profile (nome, avaliações
+  das 5 famílias, área de atendimento), **Suas Aulas Particulares** (sem
+  comissão, contato externo por WhatsApp desde o início, ~28× menos disputado
+  que o Superprof em BH), aprofundar o Superprof, e pedir indicação.
+- **Não recomendado, com evidência registrada:** GetNinjas e Cronoshare (pagam
+  por lead), Preply (~1/3 de comissão), OLX (esteira, não acumula), Reddit
+  (autopromoção viola a norma dos subs).
+- **Vídeo fica com gatilho** para janeiro/2027 — é a única aposta cara.
+
 ## Ativos externos
 
 - **Superprof** — ligado via `sameAs`. Anuncia R$ 50 e aula presencial; o site
@@ -215,14 +233,8 @@ constrói, e é um erro fácil de cometer.
   Hipótese contrariada por número não volta como opinião.
 - **Quem decide prioridade é a dona do projeto.** Volume de busca é argumento
   de prioridade, não de correção.
-
-
-## Skills de SEO/GEO/growth instaladas (2026-11-23)
-
-Em `.claude/skills/`: `seo-google`, `seo-drift`, `seo-content` (E-E-A-T), `seo-geo`, `seo-local`, `seo-cluster`
-(de AgriciDaniel/claude-seo, MIT; scripts em `.claude/scripts/`) e `content-strategy`, `site-architecture`,
-`link-building`, `competitors`, `customer-research`, `copywriting`, `copy-editing`, `referrals`, `lead-magnets`,
-`free-tools`, `analytics`, `conversion-tracking`, `ab-testing`, `product-marketing` (de coreyhaines31/marketingskills, MIT).
-**As regras deste arquivo prevalecem sobre as skills**: elas são genéricas e podem sugerir o que já foi medido e
-derrubado (ex.: `aggregateRating`, página por cidade, promessa de resultado). Dado de mercado antes de construir.
-**Não instalado de propósito:** `indexing_notify.py` (escreve no Google via Indexing API) e a flag `--indexing` do `google_auth.py`. O login do Google é só leitura.
+- **Canal externo novo entra por `canaisLead` em `src/config/site.ts`**, com
+  frase de WhatsApp própria — senão o lead dele chega indistinguível do lead do
+  site. `npm run check` falha se duas frases se repetirem
+  (regra `atribuicao-canal`). Critérios e vereditos em
+  `docs/leads-organicos/canais.md`.

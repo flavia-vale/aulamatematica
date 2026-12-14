@@ -1,10 +1,11 @@
-import { site, depoimentos } from '../config/site';
+import { site } from '../config/site';
 
 /** Perfis externos da professora. Ligar as entidades é o que permite a um
  *  buscador ou a uma IA entender que o site e o perfil são a mesma pessoa —
  *  hoje o perfil citado pelas IAs é o do Superprof, não o site. */
 const perfisExternos = [
   site.social.instagram,
+  site.social.linkedin,
   site.social.superprof,
   site.social.googleBusiness,
 ].filter(
@@ -16,48 +17,32 @@ const BUSINESS_ID = `${site.url}/#business`;
 const WEBSITE_ID = `${site.url}/#website`;
 
 /**
- * Avaliações.
+ * Avaliações — deliberadamente FORA do JSON-LD.
  *
- * `aggregateRating` e `reviewRating` SÓ existem quando há nota numérica real.
- * Os depoimentos atuais são mensagens de agradecimento, não avaliações com
- * estrela — derivar "5 de 5" delas seria inventar dado de avaliação, que é o
- * que o Google trata como spam estruturado.
+ * Os cinco depoimentos aparecem na página, visíveis para pessoas e para as
+ * IAs que leem o conteúdo renderizado. O que não existe aqui é marcação
+ * `Review` no schema, e há dois motivos independentes:
  *
- * Sem nota, o depoimento vira um `Review` com autor e texto, sem nota. É
- * schema válido e honesto. (O Google não exibe estrelas para avaliação que o
- * próprio negócio coleta e publica, então não há perda de rich result aqui.)
+ * 1. O Google exige `aggregateRating` quando há vários `Review` no mesmo
+ *    objeto. Os depoimentos são mensagens de agradecimento, não avaliações
+ *    com estrela — derivar uma nota média delas seria inventar dado de
+ *    avaliação, exatamente o que o Google trata como spam estruturado.
+ *
+ * 2. `Service` nem sequer aceita `review` na especificação de rich results,
+ *    e para `LocalBusiness` o Google **não exibe estrelas de avaliação que o
+ *    próprio negócio coleta e publica**. Ou seja: mesmo perfeita, a marcação
+ *    não produziria nenhum resultado enriquecido.
+ *
+ * Marcar aqui só gerava 10 itens inválidos no relatório de snippets — ruído
+ * que mascararia problema de verdade num ciclo futuro.
+ *
+ * **O lugar certo da avaliação com nota é o Google Business Profile**, e é
+ * exatamente para lá que os dados da Fase 3 apontam: volume de avaliação no
+ * perfil é o critério de ranqueamento em todas as listas de "melhores
+ * professores" que as quatro IAs produziram.
+ *
+ * Detectado pelo relatório de Snippets de avaliação em 2026-09-06.
  */
-const comNota = depoimentos.filter((d) => typeof d.nota === 'number');
-
-const avaliacoesSchema =
-  depoimentos.length > 0
-    ? {
-        review: depoimentos.map((d) => ({
-          '@type': 'Review',
-          author: { '@type': 'Person', name: d.nome },
-          reviewBody: d.texto,
-          ...(typeof d.nota === 'number' && {
-            reviewRating: {
-              '@type': 'Rating',
-              ratingValue: d.nota,
-              bestRating: 5,
-              worstRating: 1,
-            },
-          }),
-        })),
-        ...(comNota.length > 0 && {
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: (
-              comNota.reduce((t, d) => t + (d.nota as number), 0) / comNota.length
-            ).toFixed(1),
-            reviewCount: comNota.length,
-            bestRating: 5,
-            worstRating: 1,
-          },
-        }),
-      }
-    : {};
 
 export const personSchema = {
   '@type': 'Person',
@@ -94,6 +79,7 @@ export const localBusinessSchema = {
   url: site.url,
   image: `${site.url}/og-image.png`,
   telephone: `+${site.contact.whatsappRaw}`,
+  // Só há aula online (presencial encerrado em 18/11/2026).
   priceRange: `R$${site.preco.online}`,
   currenciesAccepted: 'BRL',
   openingHoursSpecification: [
@@ -101,7 +87,7 @@ export const localBusinessSchema = {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
       opens: '08:00',
-      closes: '21:00',
+      closes: '20:00',
     },
     {
       '@type': 'OpeningHoursSpecification',
@@ -110,18 +96,8 @@ export const localBusinessSchema = {
       closes: '14:00',
     },
   ],
-  ...avaliacoesSchema,
-  // Online é nacional; presencial tem raio real. Declarar os dois separados
-  // é o que permite ao Google entender a operação híbrida.
-  areaServed: [
-    { '@type': 'Country', name: 'Brasil' },
-    ...site.presencial.cidades.map((n) => ({ '@type': 'City', name: n })),
-  ],
-  serviceArea: {
-    '@type': 'GeoCircle',
-    geoMidpoint: { '@type': 'GeoCoordinates', address: `${site.presencial.origem}, MG, BR` },
-    geoRadius: site.presencial.raioKm * 1000,
-  },
+  // Atendimento só online, para todo o Brasil. Sem raio presencial.
+  areaServed: [{ '@type': 'Country', name: 'Brasil' }],
   address: {
     '@type': 'PostalAddress',
     addressLocality: site.city,
@@ -133,6 +109,68 @@ export const localBusinessSchema = {
   ...(perfisExternos.length > 0 && { sameAs: perfisExternos }),
 };
 
+const MANTENEDOR_ID = `${site.url}/#flavia`;
+
+/**
+ * Quem mantém o site, como entidade própria. Decidido em 18/09/2026.
+ *
+ * Duas pessoas distintas participam deste projeto, e o schema precisa dizer
+ * isso: a Taciane dá as aulas (é o `Person` do serviço, o `founder` e o
+ * `employee` do negócio) e a Flávia cuida do site, do conteúdo e da
+ * tecnologia. Sem um nó separado, a única leitura possível seria a errada —
+ * a de que é tudo a mesma pessoa.
+ *
+ * **Por que `creator` e `maintainer`, e não `publisher`.** A proposta original
+ * era trocar o `publisher` do `WebSite` por este nó. Não foi feito: o
+ * `publisher` aponta para o `LocalBusiness` desde o começo, essa ligação é o
+ * que amarra site e negócio, e ela foi construída com evidência (é o negócio
+ * que publica o conteúdo, e é o perfil dele que as buscas de BH encontram).
+ * `creator` e `maintainer` dizem o que se quer dizer — quem fez e quem cuida —
+ * sem desfazer nada.
+ *
+ * **Sem `sameAs`, e o motivo é medição.** A proposta trazia
+ * `espelhagrupos.com.br/quem-somos` e `cuponito.com.br/quem-somos` como
+ * `sameAs`. As duas URLs respondem 200, conferido em 18/09/2026, mas
+ * **nenhuma das duas nomeia a Flávia Vale** — a de Espelha Grupos atribui
+ * apenas à empresa. `sameAs` é afirmação de identidade: apontar para página
+ * que não nomeia a pessoa é pedir ao buscador para acreditar numa ligação que
+ * ele não consegue confirmar, e é o tipo de dado que este projeto não publica.
+ * Vira `sameAs` no dia em que aquelas páginas trouxerem o nome dela. Até lá,
+ * `url` aponta para o site que ela fundou, que é verificável.
+ */
+export const mantenedorSchema = {
+  '@type': 'Person',
+  '@id': MANTENEDOR_ID,
+  name: site.mantenedor.name,
+  url: 'https://espelhagrupos.com.br',
+  // O LinkedIn foi fornecido pela própria Flávia em 09/10/2026: é o perfil
+  // dela, com o nome dela, o que satisfaz a condição de `sameAs` acima.
+  sameAs: [site.mantenedor.linkedin],
+  description:
+    'Fundadora da FV TECH e do Espelha Grupos. Mantém este site: conteúdo, tecnologia e publicação. Não dá as aulas.',
+  // A empresa entra só como vínculo da mantenedora, nunca como o negócio do
+  // site: quem dá as aulas e publica é a professora (`publisher` acima).
+  worksFor: {
+    '@type': 'Organization',
+    name: site.mantenedor.empresa.nomeFantasia,
+    legalName: site.mantenedor.empresa.razaoSocial,
+    taxID: site.mantenedor.empresa.cnpj,
+  },
+};
+
+/**
+ * `@id` da pessoa que assina um artigo, pelo nome do frontmatter.
+ *
+ * O `BlogPosting` apontava sempre para a professora. Se um artigo fosse
+ * assinado por outra pessoa, o schema afirmaria uma autoria que a página não
+ * mostra. Nome desconhecido vira um `Person` só com nome, sem inventar ligação.
+ */
+export const pessoaPorNome = (nome: string) => {
+  if (nome === site.teacher.name) return { '@id': PERSON_ID };
+  if (nome === site.mantenedor.name) return { '@id': MANTENEDOR_ID };
+  return { '@type': 'Person', name: nome };
+};
+
 export const websiteSchema = {
   '@type': 'WebSite',
   '@id': WEBSITE_ID,
@@ -140,6 +178,8 @@ export const websiteSchema = {
   name: site.brand,
   inLanguage: site.locale,
   publisher: { '@id': BUSINESS_ID },
+  creator: { '@id': MANTENEDOR_ID },
+  maintainer: { '@id': MANTENEDOR_ID },
 };
 
 export const serviceSchema = (params: {
@@ -176,39 +216,39 @@ export const serviceSchema = (params: {
         },
       },
     },
-    {
-      '@type': 'Offer',
-      name: 'Aula presencial',
-      priceCurrency: 'BRL',
-      availability: 'https://schema.org/InStock',
-      url: params.url,
-      areaServed: {
-        '@type': 'GeoCircle',
-        geoMidpoint: { '@type': 'GeoCoordinates', address: `${site.presencial.origem}, MG, BR` },
-        geoRadius: site.presencial.raioKm * 1000,
-      },
-      priceSpecification: {
-        '@type': 'PriceSpecification',
-        minPrice: site.preco.presencialMin,
-        maxPrice: site.preco.presencialMax,
-        priceCurrency: 'BRL',
-      },
-    },
   ],
-  ...avaliacoesSchema,
   provider: { '@id': BUSINESS_ID },
-  // Online é nacional; presencial tem raio real. Declarar os dois separados
-  // é o que permite ao Google entender a operação híbrida.
-  areaServed: [
-    { '@type': 'Country', name: 'Brasil' },
-    ...site.presencial.cidades.map((n) => ({ '@type': 'City', name: n })),
-  ],
-  serviceArea: {
-    '@type': 'GeoCircle',
-    geoMidpoint: { '@type': 'GeoCoordinates', address: `${site.presencial.origem}, MG, BR` },
-    geoRadius: site.presencial.raioKm * 1000,
-  },
+  // Só online, para todo o Brasil (presencial encerrado em 18/11/2026).
+  areaServed: [{ '@type': 'Country', name: 'Brasil' }],
   audience: { '@type': 'EducationalAudience', educationalRole: site.service.audience },
+});
+
+/**
+ * Service de ensino superior — mesma área de atendimento (online, Brasil), SEM oferta de preço.
+ *
+ * Por que separado: o `serviceSchema` acima declara o preço da aula online,
+ * que é o valor de fundamental e médio. Reaproveitá-lo numa página de Cálculo
+ * declararia ao Google um preço que não é o desta linha, e ancoraria a
+ * operação muito abaixo da faixa de mercado de exatas do ensino superior
+ * (R$ 80–140/h, medido na Fase 3).
+ *
+ * Enquanto `precoSuperior.valor` for nulo, nenhuma oferta com preço é emitida
+ * e nenhuma página de ensino superior exibe R$ — o que também mantém a regra
+ * `preco-sem-vigencia` da varredura satisfeita sem exceção nominal.
+ */
+export const serviceSchemaSuperior = (params: {
+  name: string;
+  description: string;
+  url: string;
+}) => ({
+  '@type': 'Service',
+  serviceType: 'Aulas particulares de Matemática para ensino superior',
+  name: params.name,
+  description: params.description,
+  url: params.url,
+  provider: { '@id': BUSINESS_ID },
+  areaServed: [{ '@type': 'Country', name: 'Brasil' }],
+  audience: { '@type': 'EducationalAudience', educationalRole: 'Estudantes de ensino superior' },
 });
 
 export const faqSchema = (faqs: { q: string; a: string }[]) => ({

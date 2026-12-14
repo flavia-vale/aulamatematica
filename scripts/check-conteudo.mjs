@@ -82,6 +82,27 @@ const paginas = htmlFiles(DIST).map((f) => {
 
 const indexaveis = paginas.filter((p) => !p.noindex);
 
+/**
+ * Links internos que cada página EMITE, já normalizados em rota.
+ *
+ * Só conta `href` de mesma origem: caminho começando em `/`, sem `//`, sem
+ * protocolo. Âncora, query e `.html` saem fora — é a mesma normalização do
+ * `leadMessage`, e pelo mesmo motivo de sempre (com `build.format: 'file'` a
+ * rota real e o href escrito não são a mesma string).
+ */
+const linksInternos = (html) =>
+  new Set(
+    [...html.matchAll(/href="(\/[^"#?]*)/g)]
+      .map((m) => m[1])
+      .filter((h) => !h.startsWith('//'))
+      .map((h) => {
+        const r = ('/' + h.replace(/^\/+|\/+$/g, '')).replace(/\.html$/, '').replace(/\/index$/, '/');
+        return r === '/' || r === '' ? '/' : r;
+      }),
+  );
+
+for (const p of paginas) p.links = linksInternos(p.html);
+
 // ---------- R1 · título e descrição existem e são únicos ----------
 const vistos = { titulo: new Map(), descricao: new Map() };
 for (const p of paginas) {
@@ -148,7 +169,105 @@ for (const p of paginas) {
     );
 }
 
-// ---------- R5 · linhas congeladas ----------
+// ---------- R4b · preço escrito à mão que diverge do oficial ----------
+// Em 09/10/2026 o preço mudou (online R$ 45 → 60) e três artigos de prova de
+// admissão traziam "R$ 45" escrito no texto, anunciando o preço velho em
+// silêncio. Em 18/11/2026 mudou de novo (online R$ 80) e o presencial saiu do
+// ar. A fonte do valor oficial é o JSON-LD da home (`Offer.price` do online),
+// que sai de `site.preco`; qualquer frase "aula online … R$ X" que divirja
+// dele falha. Faixas de mercado ("R$ 50 a R$ 150") não casam com o padrão,
+// porque não falam da aula daqui.
+const home = paginas.find((p) => p.rota === '/');
+const precoOficial = {
+  online: Number(pega(home?.html ?? '', /"name":"Aula online","price":(\d+)/)),
+};
+if (!precoOficial.online)
+  erro('preco-oficial', '/', 'não achei o preço oficial no JSON-LD da home — a regra de preço divergente ficou cega');
+else
+  for (const p of paginas) {
+    const texto = decodeEnt(p.html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' '))
+      .replace(/\s+/g, ' ');
+    for (const m of texto.matchAll(/aula online[^.]{0,40}?R\$\s?(\d+)/gi))
+      if (+m[1] !== precoOficial.online)
+        erro('preco-divergente', p.rota, `"${m[0]}" — o online oficial é R$ ${precoOficial.online}`);
+  }
+
+// ---------- R4b' · o atendimento presencial acabou ----------
+// Decidido em 18/11/2026 pela dona do projeto: só aula online, e o valor passou
+// a R$ 80. A página de BH (presencial) saiu do ar e responde 301. Esta regra
+// impede que o presencial volte por esquecimento — em texto visível, FAQ,
+// schema ou link. Dizer "não há aula presencial" e citar o presencial como
+// categoria de mercado (tabela de preços, comparação genérica) continua
+// permitido: os padrões abaixo pegam só a OFERTA (raio, casa do aluno, local
+// público, "atendo presencialmente", oferta com preço no JSON-LD).
+const OFERTA_PRESENCIAL = [
+  /atend\w*\s+(também\s+)?presencialmente/i,
+  /(?:raio|até)\s+(?:de\s+)?\d+\s*km/i,
+  /na casa do aluno/i,
+  /local público/i,
+  /presenciais?\s+em\s+(?:BH|Belo Horizonte)/i,
+  /presencial[^.]{0,60}a partir de R\$/i,
+];
+for (const p of paginas) {
+  const texto = decodeEnt(p.html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ');
+  for (const re of OFERTA_PRESENCIAL) {
+    const m = texto.match(re);
+    if (m) erro('presencial-encerrado', p.rota, `"${m[0]}" — o atendimento presencial foi encerrado em 18/11/2026`);
+  }
+  if (/"name":"Aula presencial"|"serviceArea"|"geoRadius"/.test(p.html))
+    erro('presencial-encerrado', p.rota, 'JSON-LD ainda declara oferta ou raio presencial (serviceArea/geoRadius/Aula presencial)');
+}
+
+// ---------- R4c · pauta nova sem âncora ----------
+// Decidido em 09/10/2026, a partir do Search Console de 3 meses: os 4 artigos
+// com escola, prova ou data (CEFET-MG, Coltec, Colégio Militar, Cálculo 1 UFMG)
+// têm TODOS os 13 cliques do blog; os 11 genéricos somam 452 impressões e zero
+// clique, e o de `atividades de matemática` (50 mil buscas/mês) não teve nem
+// impressão. Daí a regra: artigo publicado a partir de 09/10 precisa ter no
+// título uma prova, uma instituição, um ano escolar ou um ano-calendário.
+// Artigos anteriores ficam de fora — a regra vale para pauta nova, não
+// reescreve o que já existe. Ver plano-maquina-de-alunos-2026-10-09.md.
+const REGRA_PAUTA_DESDE = '2026-10-09';
+const ANCORA =
+  /\b20\d\d\b|\d+º\s*ano|\bENEM\b|ENCCEJA|UFMG|PUC|CEFET|Coltec|Colégio Militar|\bGAAL\b|Cálculo|recupera|vestibular|edital|prova final/i;
+for (const p of indexaveis) {
+  if (!p.rota.startsWith('/blog/')) continue;
+  const publicado = pega(p.html, /"@type":"BlogPosting"[^]*?"datePublished":"(\d{4}-\d{2}-\d{2})/);
+  if (publicado && publicado >= REGRA_PAUTA_DESDE && !ANCORA.test(p.titulo))
+    erro(
+      'pauta-sem-ancora',
+      p.rota,
+      `artigo de ${publicado} sem prova, instituição, ano escolar ou data no título — pauta genérica não gerou clique (Search Console, 09/10)`,
+    );
+}
+
+// ---------- R5 · avaliação inventada no JSON-LD ----------
+// Três vezes em 2026-09-06 essa marcação tentou entrar: no pedido de
+// depoimentos fabricados, num `nota ?? 5` que eu mesmo escrevi, e como
+// "erro a corrigir" no relatório de Snippets do Search Console.
+//
+// `review` e `aggregateRating` no schema deste site significam derivar nota
+// de mensagem de agradecimento — dado de avaliação inventado, que o Google
+// trata como spam estruturado. E não há ganho: ele não exibe estrela para
+// avaliação que o próprio negócio coleta e publica.
+//
+// Os depoimentos ficam VISÍVEIS na página. Só a marcação é proibida.
+// O lugar da nota é o Google Business Profile.
+for (const p of paginas) {
+  for (const bloco of p.html.matchAll(
+    /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+  )) {
+    if (/"(review|aggregateRating)"\s*:/.test(bloco[1]))
+      erro(
+        'avaliacao-no-schema',
+        p.rota,
+        'JSON-LD contém review/aggregateRating — nota derivada de depoimento é dado de avaliação inventado; ver docs/leads-organicos/registro-ciclos.md',
+      );
+  }
+}
+
+// ---------- R6 · linhas congeladas ----------
 // Padrões declarados em linhas-congeladas.md como `- rota: <glob>`
 if (existsSync(CONGELADAS)) {
   const globs = [...readFileSync(CONGELADAS, 'utf8').matchAll(/^-\s*rota:\s*(\S+)/gm)].map((m) => m[1]);
@@ -160,7 +279,7 @@ if (existsSync(CONGELADAS)) {
   }
 }
 
-// ---------- R6 · toda página indexável está no llms.txt e nas pendências ----------
+// ---------- R7 · toda página indexável está no llms.txt e nas pendências ----------
 const llms = existsSync(LLMS) ? readFileSync(LLMS, 'utf8') : '';
 const pend = existsSync(PENDENCIAS) ? readFileSync(PENDENCIAS, 'utf8') : '';
 for (const p of indexaveis) {

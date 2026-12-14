@@ -3,17 +3,17 @@ import Base from '../layouts/Base.astro';
 import FAQ from '../components/FAQ.astro';
 import Preco from '../components/Preco.astro';
 import Depoimentos from '../components/Depoimentos.astro';
+import LeituraRelacionada from '../components/LeituraRelacionada.astro';
 import { site, waLinkFor } from '../config/site';
 import {
   graph,
   personSchema,
   localBusinessSchema,
-  websiteSchema,
   serviceSchema,
   faqSchema,
 } from '../lib/schema';
 
-const title = 'Aulas particulares de matemática online — Reforço escolar com professora da UFMG';
+const title = 'Aulas particulares de matemática — online para todo o Brasil | Taciane Andrade';
 const description = `Aulas particulares de matemática online para alunos do ensino fundamental e médio. Reforço escolar, recuperação e acompanhamento com ${site.teacher.name}, licencianda em Matemática pela UFMG. Aula diagnóstica gratuita.`;
 
 const faqs = [
@@ -31,11 +31,11 @@ const faqs = [
   },
   {
     q: 'Quanto custa a aula particular de matemática?',
-    a: `A aula online de ${site.preco.duracaoMin} minutos custa R$ ${site.preco.online}. A presencial, na casa do aluno ou em local público dentro de ${site.presencial.raioKm} km de ${site.presencial.origem}, começa em R$ ${site.preco.presencialMin} e varia conforme a distância e o nível. Valores vigentes desde ${site.preco.vigenciaTexto}, com desconto em pacotes mensais e trimestrais. A aula diagnóstica inicial de ${site.preco.diagnosticoMin} minutos é gratuita e sem compromisso — e você fala comigo direto pelo WhatsApp, sem taxa, assinatura ou cadastro em plataforma.`,
+    a: `A aula online de ${site.preco.duracaoMin} minutos custa R$ ${site.preco.online}. Valores vigentes desde ${site.preco.vigenciaTexto}, com desconto em pacotes mensais e trimestrais. A aula diagnóstica inicial de ${site.preco.diagnosticoMin} minutos é gratuita e sem compromisso — e você fala comigo direto pelo WhatsApp, sem taxa, assinatura ou cadastro em plataforma.`,
   },
   {
-    q: 'Atende alunos fora de Belo Horizonte?',
-    a: 'Sim. As aulas online são individuais e ao vivo, e atendo alunos de qualquer cidade do Brasil. Em Belo Horizonte e num raio de 20 km também atendo presencialmente, na casa do aluno ou em local público.',
+    q: 'Atende alunos de outras cidades?',
+    a: 'Sim. As aulas online são individuais e ao vivo, e atendo alunos de qualquer cidade do Brasil.',
   },
   {
     q: 'Como agendar a primeira aula?',
@@ -46,10 +46,9 @@ const faqs = [
 const schema = graph(
   personSchema,
   localBusinessSchema,
-  websiteSchema,
   serviceSchema({
     name: 'Aulas particulares de matemática online',
-    description: 'Reforço escolar de matemática para alunos do ensino fundamental e médio. Aulas individuais, online para todo o Brasil ou presenciais em Belo Horizonte e região.',
+    description: 'Reforço escolar de matemática para alunos do ensino fundamental e médio. Aulas individuais, online para todo o Brasil.',
     url: site.url,
   }),
   faqSchema(faqs),
@@ -94,7 +93,7 @@ const schema = graph(
         <dl class="mt-12 grid grid-cols-3 gap-6 border-t border-stone-200 pt-8 text-sm">
           <div>
             <dt class="text-stone-500">Modalidade</dt>
-            <dd class="mt-1 font-semibold text-stone-900">Online ou presencial</dd>
+            <dd class="mt-1 font-semibold text-stone-900">Online, ao vivo</dd>
           </div>
           <div>
             <dt class="text-stone-500">Foco</dt>
@@ -262,6 +261,40 @@ const schema = graph(
   </section>
 
   <!-- FAQ -->
+  <LeituraRelacionada
+    titulo="Antes de contratar, vale ler."
+    itens={[
+        { href: "/blog/meu-filho-nao-aprende-matematica", titulo: "Meu filho não aprende matemática", resumo: "Roteiro de cinco passos para a família investigar em casa antes de contratar qualquer aula." },
+        { href: "/blog/sinais-aluno-precisa-reforco-matematica", titulo: "8 sinais de que o aluno precisa de reforço", resumo: "Como distinguir dificuldade passageira de lacuna acumulada, e três coisas que não são sinal." },
+        { href: "/blog/aula-de-matematica-online-funciona", titulo: "Aula online funciona?", resumo: "O que a videochamada resolve, o que ela atrapalha, e para que perfil de aluno cada formato serve." },
+        { href: "/blog/como-escolher-professor-particular-matematica", titulo: "Como escolher um professor particular", resumo: "Sete perguntas para fazer antes de fechar, e o que cada resposta revela sobre o método." },
+        { href: "/blog/quanto-custa-aula-particular-matematica", titulo: "Quanto custa uma aula particular", resumo: "Faixas reais do mercado, o que move o valor, e os valores praticados aqui." },
+        { href: "/blog/lacunas-de-matematica-do-fundamental", titulo: "As 6 lacunas do fundamental", resumo: "Fração, sinais, proporção, potência, equação e leitura de enunciado, com um teste de um minuto." },
+        { href: "/blog/recuperacao-de-matematica-fim-do-ano", titulo: "Recuperação: as últimas 8 semanas", resumo: "Plano realista para o fim do ano letivo, com o que priorizar quando o tempo é curto." },
+        { href: "/blog/como-estudar-matematica-sozinho", titulo: "Como estudar matemática sozinho", resumo: "Um método de cinco passos e os cinco hábitos que parecem estudo e não são." },
+        { href: "/blog/por-que-matematica-parece-dificil", titulo: "Por que matemática parece difícil", resumo: "As causas reais da dificuldade no ensino básico, e o que fazer com cada uma." },
+        { href: "/blog/matematica-enem-conteudos-que-mais-caem", titulo: "Os 10 conteúdos que mais caem no ENEM", resumo: "Os temas de maior frequência histórica, em ordem, com distribuição de tempo de estudo." },
+        { href: "/blog/atividades-de-matematica-para-praticar-em-casa", titulo: "Atividades para praticar em casa", resumo: "Onde achar material gratuito confiável e como usá-lo para que ensine de fato." },
+    ]}
+  />
+
+  <!--
+    Bloco próprio para as provas de admissão das escolas técnicas e militares
+    de BH, criado em 18/09/2026. Separado do bloco acima de propósito: o
+    público é outro (família de 9º ano com data marcada) e o Coverage de
+    16/09 mostrou que artigo novo precisa de link de página com impressão
+    para sair de "Detectada, mas não indexada" — a home tem a segunda maior.
+  -->
+  <LeituraRelacionada
+    eyebrow="Provas de admissão em BH"
+    titulo="Coltec, CEFET-MG e Colégio Militar: as datas já estão marcadas."
+    itens={[
+        { href: "/blog/matematica-coltec-ufmg-como-preparar", titulo: "Matemática do Coltec 2027", resumo: "Dez questões com peso 2, e zerar elimina: o que o edital cobra e um plano de estudo." },
+        { href: "/blog/matematica-cefet-mg-prova-o-que-estudar", titulo: "Matemática do CEFET-MG", resumo: "Fase única, caderno de cinco matérias: o que isso muda no jeito de estudar e de resolver a prova." },
+        { href: "/blog/matematica-colegio-militar-bh-exame-intelectual", titulo: "Colégio Militar: a próxima edição", resumo: "O exame exige 50% dos pontos em matemática. Um plano de um ano para quem presta em 2027." },
+    ]}
+  />
+
   <Depoimentos />
 
   <Preco />

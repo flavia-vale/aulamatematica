@@ -33,6 +33,10 @@ Além dos erros, ele emite **avisos** que não falham: título acima de 60
 caracteres, descrição acima de 160, e título sem número concreto. São
 hipóteses ainda não medidas — viram pergunta do Ciclo 1, não conserto.
 
+Desde 23/12 ele também **falha** se o título principal sair com palavras
+grudadas (`h1-grudado`) e **avisa** quando uma data que já passou está escrita
+como se fosse chegar (`data-vencida`).
+
 Regras em `scripts/check-conteudo.mjs`, com exceções nominais no topo do
 arquivo.
 
@@ -106,9 +110,9 @@ e várias hipóteses já derrubadas por dado.
   as citações reproduzem é o que as páginas declaram em texto e `FAQPage`:
   R$ 45 por 50 minutos (o preço da época; desde 09/10 é R$ 60), diagnóstica
   gratuita, "todo o Brasil", UFMG.
-- **O perfil do Google não aparece no Maps nem no pacote local** (03/10, três
-  consultas). Hipótese mais forte: a verificação está pendente (exige vídeo),
-  e perfil não verificado não é exibido. Aparecem perfis sem endereço com 2
+- **O perfil do Google está verificado** (informado pela dona do projeto em
+  23/12/2026). Em 03/10, antes disso, não aparecia no Maps nem no pacote local em
+  três consultas; falta repetir as três. Aparecem perfis sem endereço com 2
   avaliações; o da Taciane tem 4, sendo 3 de famílias.
 - **O WhatsApp é DDD 32 (Juiz de Fora) numa marca que promete BH.** O site
   explica isso ao lado do número, no rodapé e em `/contato`, desde 18/09.
@@ -133,7 +137,8 @@ linha é o erro do `new Date()` em câmera lenta.
 
 ### Duas linhas de ensino (superior aberta em 2026-09-17)
 
-- **Fundamental e médio** — reforço escolar, recuperação e ENEM. Preço
+- **Fundamental e médio** — do 1º ano do fundamental ao 3º do médio (o 1º ao 5º
+  ano consta no site desde 23/12/2026): reforço escolar, recuperação e ENEM. Preço
   publicado: **R$ 80 online** (desde 18/11/2026; antes R$ 60 desde 09/10, e
   R$ 45 antes disso). Vale para novos alunos; quem já é aluno segue no valor
   combinado, e isso não aparece no site.

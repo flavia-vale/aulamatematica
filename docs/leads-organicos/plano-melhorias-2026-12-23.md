@@ -2,7 +2,8 @@
 
 Dados: Search Console de 22/09 a 21/12 ([dados-2026-12-23/](dados-2026-12-23/)),
 comparado com o export de 03/12; leitura das 35 páginas do site; regras do
-Manual Base 1.4 do Bem Citado. **Nenhuma página foi alterada nesta rodada.**
+Manual Base 1.4 do Bem Citado. A etapa 1 foi feita no
+mesmo dia, depois das respostas da Flávia (seção 5).
 
 ## 1. O Google derrubou o site?
 
@@ -80,6 +81,13 @@ ruído. Não pedem ação.
 
 ## 3. O plano
 
+**Feito em 23/12 (itens 1 a 5 e parte do 17):** Coltec, CEFET-MG e Colégio Militar sem
+texto vencido (este último foi achado pela regra nova); títulos das seis páginas
+do superior sem palavras grudadas; `llms.txt`; regras `data-vencida` e
+`h1-grudado`; 1º ao 5º ano na home, `/sobre`, reforço, professor particular e
+artigo de preço. No CEFET-MG, os dias de matrícula e da lista de espera ficaram
+de fora: o site da Copeve não respondeu.
+
 Ordem: corrigir o que está errado, medir, provar que existe uma professora de
 verdade e só depois pensar em página nova. **Nenhuma página nova até a leitura
 de fevereiro.**
@@ -140,8 +148,9 @@ Com esse material:
 ### Fora do site
 
 O perfil do Google é a porta de "perto de mim". Em 03/10 ele não aparecia no Maps
-e a verificação por vídeo parecia pendente. Não recebi notícia desde então. Se
-continuar assim, **verificar o perfil vale mais que qualquer item da etapa 4**.
+e a verificação por vídeo parecia pendente. **Em 23/12 a Flávia
+informou que ele está verificado.** Próximo passo: repetir as três buscas de 03/10 no
+Maps e pedir avaliação às famílias atuais.
 
 ## 4. O que não fazer
 
@@ -153,6 +162,14 @@ continuar assim, **verificar o perfil vale mais que qualquer item da etapa 4**.
   maio de 2026.
 
 ## 5. Decisões da Flávia
+
+**Respostas de 23/12:** preço do superior: "60" (**aguarda confirmação**, ver
+abaixo); atende do 1º ao 5º ano: sim; perfil do Google verificado: sim.
+
+Os R$ 60 não foram publicados porque ficariam abaixo dos R$ 80 do fundamental e
+médio, e o artigo de preço diz que o superior custa mais (R$ 80 a R$ 140 no
+mercado). Se confirmado, muda nas sete páginas do superior, no artigo de preço,
+no JSON-LD e no `llms.txt`.
 
 1. **Preço do ensino superior.** Sem ele, as seis páginas terminam em "o valor sai
    depois". Se a linha não for prioridade em 2027, a alternativa ao item 14 é
@@ -188,7 +205,7 @@ antes de concluir. Correção de erro continua normal.
 - Quantas conversas e alunos o site trouxe desde outubro.
 - Quantas das 35 páginas estão indexadas: o relatório de Indexação não veio.
 - Que busca leva a qual página: o cruzamento não foi exportado.
-- O estado atual do perfil do Google.
+- Se o perfil do Google, já verificado, aparece no Maps.
 
 ## Fontes
 

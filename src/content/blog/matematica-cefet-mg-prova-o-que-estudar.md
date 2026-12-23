@@ -2,15 +2,15 @@
 title: "Matemática do CEFET-MG: o que estudar para 2027"
 description: "A seleção do CEFET-MG para 2027 é fase única, com 2.174 vagas e um caderno só, de cinco matérias. O que isso muda no jeito de estudar matemática."
 publishedAt: 2026-09-18
-updatedAt: 2026-12-04
+updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["cefet-mg", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
 precoVigencia: "2026-11"
 faq:
-  - q: "Quando saem o gabarito e o resultado da seleção do CEFET-MG 2027?"
-    a: "Pelo Edital nº 491/2026: o caderno de provas e o gabarito preliminar saíram a partir das 20h de 30 de novembro; recursos contra questões e gabarito, até 1º de dezembro; gabarito definitivo em 3 de dezembro; resultado preliminar em 10 de dezembro, depois das 20h; resultado final em 15 de dezembro, depois das 20h, sem recurso. Mudanças de data são publicadas no portal da Copeve, que vale mais do que este texto."
-  - q: "Meu filho fez a prova. O que fazer agora, antes do resultado?"
+  - q: "Quando saíram o gabarito e o resultado da seleção do CEFET-MG 2027?"
+    a: "Pelo Edital nº 491/2026: o caderno de provas e o gabarito preliminar saíram a partir das 20h de 30 de novembro; recursos contra questões e gabarito foram aceitos até 1º de dezembro; o edital marcou o gabarito definitivo para 3 de dezembro, o resultado preliminar para 10 de dezembro e o resultado final para 15 de dezembro, depois das 20h, sem recurso. Mudanças de data são publicadas no portal da Copeve, que vale mais do que este texto."
+  - q: "Meu filho fez a prova. O que fazer agora?"
     a: "Baixar o caderno e o gabarito no portal da Copeve, refazer as 15 questões de matemática e anotar, em cada erro, se foi conteúdo, conta, leitura, tempo ou chute. Isso diz o que ele precisa fechar antes do ensino médio, tenha passado ou não, e é o melhor ponto de partida para uma nova tentativa."
   - q: "Se não for convocado na primeira chamada, ainda há chance?"
     a: "O edital prevê chamadas adicionais a partir de uma lista de espera, formada pelos candidatos excedentes que manifestarem interesse (itens 17.8 e seguintes). Como se manifestar, e em que prazo, está na Seção 18 do edital e no portal da Copeve; não deixe isso para depois do resultado."
@@ -26,7 +26,7 @@ faq:
     a: "Aula online de 50 minutos: R$ 80. Pacote mensal com desconto para frequência semanal. A aula diagnóstica de 30 minutos é gratuita."
 ---
 
-**Resposta direta:** a seleção do CEFET-MG para 2027 foi em **fase única**, com um caderno único de **50 questões objetivas** de cinco matérias — português e literatura, matemática, ciências, geografia e história —, aplicado no **domingo, 29 de novembro de 2026**, à tarde, em três horas. A matemática teve **15 das 50 questões**, 30% da nota. O resultado preliminar sai em **10 de dezembro** e o final em **15 de dezembro**, ambos depois das 20h, segundo o Edital nº 491/2026. A consequência prática para quem estuda: aqui não existe uma prova de matemática isolada para treinar, existe **uma prova de resistência de três horas em que a matemática é uma parte** — e é isso que o plano de estudo precisa levar em conta.
+**Resposta direta:** a seleção do CEFET-MG para 2027 foi em **fase única**, com um caderno único de **50 questões objetivas** de cinco matérias — português e literatura, matemática, ciências, geografia e história —, aplicado no **domingo, 29 de novembro de 2026**, à tarde, em três horas. A matemática teve **15 das 50 questões**, 30% da nota. Pelo Edital nº 491/2026, o resultado preliminar estava marcado para **10 de dezembro** e o final para **15 de dezembro**; a matrícula é em janeiro de 2027. A consequência prática para quem estuda: aqui não existe uma prova de matemática isolada para treinar, existe **uma prova de resistência de três horas em que a matemática é uma parte** — e é isso que o plano de estudo precisa levar em conta.
 
 ## O calendário depois da prova
 
@@ -88,7 +88,7 @@ E a parte que não é conteúdo: **resolver provas anteriores do próprio CEFET-
 
 ## Se o seu filho já fez a prova
 
-Enquanto o resultado não sai, há uma coisa útil a fazer, e ela vale tenha ele passado ou não:
+Se ele ficou como excedente, confira já no portal da Copeve o prazo para manifestar interesse na lista de espera: quem perde o prazo sai da fila. E há uma coisa útil a fazer, tenha ele passado ou não:
 
 1. **Baixar o caderno e o gabarito** no portal da Copeve.
 2. **Refazer as 15 questões de matemática**, sem olhar a resolução, e conferir com o gabarito.

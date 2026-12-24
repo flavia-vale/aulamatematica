@@ -178,7 +178,7 @@ for (const p of paginas) {
 // ---------- R4b · preço escrito à mão que diverge do oficial ----------
 // Em 09/10/2026 o preço mudou (online R$ 45 → 60) e três artigos de prova de
 // admissão traziam "R$ 45" escrito no texto, anunciando o preço velho em
-// silêncio. Em 18/11/2026 mudou de novo (online R$ 80) e o presencial saiu do
+// silêncio. Em 23/12/2026 voltou a R$ 60. Em 18/11/2026 mudou de novo (online R$ 80) e o presencial saiu do
 // ar. A fonte do valor oficial é o JSON-LD da home (`Offer.price` do online),
 // que sai de `site.preco`; qualquer frase "aula online … R$ X" que divirja
 // dele falha. Faixas de mercado ("R$ 50 a R$ 150") não casam com o padrão,

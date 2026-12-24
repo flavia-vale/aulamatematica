@@ -139,7 +139,7 @@ linha é o erro do `new Date()` em câmera lenta.
 
 - **Fundamental e médio** — do 1º ano do fundamental ao 3º do médio (o 1º ao 5º
   ano consta no site desde 23/12/2026): reforço escolar, recuperação e ENEM. Preço
-  publicado: **R$ 80 online** (desde 18/11/2026; antes R$ 60 desde 09/10, e
+  publicado: **R$ 60 online** (desde 23/12/2026; foi R$ 80 de 18/11 a 23/12, R$ 60 desde 09/10, e
   R$ 45 antes disso). Vale para novos alunos; quem já é aluno segue no valor
   combinado, e isso não aparece no site.
 - **Ensino superior** — pré-cálculo, Cálculo I, II e III, Estatística e
@@ -147,7 +147,7 @@ linha é o erro do `new Date()` em câmera lenta.
   schema delas usa `serviceSchemaSuperior`, sem oferta com preço. O motivo:
   a Fase 4 mediu este segmento com os **três maiores tetos de lance de toda a
   tabela** (R$ 9,41 a R$ 10,02) e a Fase 3 encontrou professores de cálculo
-  cobrando R$ 80–140/h. Aplicar os R$ 80 aqui ancoraria a operação no piso dessa faixa
+  cobrando R$ 80–140/h. Aplicar os R$ 60 aqui ancoraria a operação abaixo dessa faixa
   do mercado. **O valor de ensino superior ainda não foi definido pela
   dona do projeto** — enquanto `precoSuperior.valor` for nulo em
   `config/site.ts`, as páginas dizem que o valor sai após a diagnóstica.
@@ -162,7 +162,7 @@ linha é o erro do `new Date()` em câmera lenta.
 
 ### Só aula online (presencial encerrado em 18/11/2026)
 
-- **Online — R$ 80/aula, todo o Brasil.** É a única modalidade. O atendimento
+- **Online — R$ 60/aula, todo o Brasil.** É a única modalidade. O atendimento
   presencial (antes "a partir de R$ 70, até 20 km do centro de BH") foi
   encerrado por decisão da dona do projeto.
 - `/aulas-particulares-matematica-bh` saiu do ar e responde 301 para
@@ -211,9 +211,8 @@ os cinco critérios de avaliação e um critério de morte por canal, está em
 ## Ativos externos
 
 - **Superprof** — ligado via `sameAs`. Anuncia R$ 50 e aula presencial; o site
-  anuncia R$ 80 e só online (desde 18/11). A dona do projeto decidiu **não
-  corrigir** a divergência em 2026-09; ela só cresceu e é decisão dela de
-  novo.
+  anuncia R$ 60 (desde 23/12) e só online. A dona do projeto decidiu **não
+  corrigir** a divergência em 2026-09.
 - **Google Business Profile** — existe como "Taciane S. — Professora
   Particular de Matemática". Falta a URL canônica em
   `site.social.googleBusiness`, e o nome diverge do resto ("Taciane

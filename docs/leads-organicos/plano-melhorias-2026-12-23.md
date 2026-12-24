@@ -179,6 +179,9 @@ no JSON-LD e no `llms.txt`.
    mas o artigo de recuperação orienta 4º e 5º ano. Isso define o item 17.
 3. **Quantos alunos novos cabem na agenda em fevereiro?** É o teto de tudo.
 
+**Mudança de 23/12:** o preço do fundamental e médio voltou de R$ 80 para R$ 60, por
+decisão da Flávia. O do superior segue sem valor publicado.
+
 ## 6. Como saber se foi o Google
 
 **Primeira leitura, a partir de 28/12.** No Search Console, Desempenho, exportar

@@ -6,7 +6,7 @@ updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["coltec", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
-precoVigencia: "2026-11"
+precoVigencia: "2026-12"
 ---
 
 **Resposta direta:** a prova do Coltec cobra a matemática do ensino fundamental inteiro em 10 questões, e elas têm **peso 2** — o mesmo de português e o dobro de ciências, história e geografia. Quem tira zero em matemática está eliminado, independentemente do resto. A prova da seleção de 2027 foi em **22 de novembro de 2026**, e o cronograma do edital previa o resultado final para **11 de dezembro**. Quem vai prestar a próxima tem tempo para um plano sério, desde que ele comece pelo diagnóstico e não pelo conteúdo do 9º ano.
@@ -101,7 +101,7 @@ Dão, se a base estiver razoável e o aluno fizer as listas. Se o diagnóstico m
 É, ao vivo e individual, e funciona desde que tenha lista entre uma e outra. Atendo alunos de qualquer cidade do Brasil.
 
 **Quanto custa a preparação?**
-A aula online de 50 minutos custa R$ 80. Há pacote mensal com desconto para quem fecha a frequência semanal. A aula diagnóstica de 30 minutos é gratuita, e serve justamente para dizer de quantas aulas o seu caso precisa antes de você decidir.
+A aula online de 50 minutos custa R$ 60. Há pacote mensal com desconto para quem fecha a frequência semanal. A aula diagnóstica de 30 minutos é gratuita, e serve justamente para dizer de quantas aulas o seu caso precisa antes de você decidir.
 
 **Vale a pena tentar Coltec e CEFET-MG no mesmo ano?**
 Vale, e é comum: as provas são em datas diferentes e o conteúdo se sobrepõe bastante, então a preparação é quase a mesma. As diferenças estão no formato e no peso de cada prova — e é isso que o plano de estudo precisa acomodar.

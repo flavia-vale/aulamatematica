@@ -6,7 +6,7 @@ updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["colégio militar", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
-precoVigencia: "2026-11"
+precoVigencia: "2026-12"
 faq:
   - q: "Quando saiu o resultado do Exame Intelectual de 18 de outubro?"
     a: "Pelo calendário divulgado para o processo seletivo 2026/2027, as datas previstas eram: gabarito preliminar em 19 de outubro, recursos em 20 e 21 de outubro, resultado parcial da prova objetiva em 13 de novembro, da produção textual em 27 de novembro e resultado final do exame intelectual em 11 de dezembro de 2026. Confira sempre no site do concurso, porque o calendário pode ser retificado."
@@ -21,7 +21,7 @@ faq:
   - q: "A aula é online?"
     a: "É. A aula é individual e ao vivo por videochamada, e atendo alunos de qualquer cidade do Brasil."
   - q: "Quanto custa?"
-    a: "Aula online de 50 minutos: R$ 80. Pacote mensal com desconto. A aula diagnóstica de 30 minutos é gratuita."
+    a: "Aula online de 50 minutos: R$ 60. Pacote mensal com desconto. A aula diagnóstica de 30 minutos é gratuita."
 ---
 
 **Resposta direta:** o Exame Intelectual do processo seletivo dos Colégios Militares para 2027 foi aplicado em **18 de outubro de 2026**. O calendário previa o resultado final para 11 de dezembro. Para quem vai prestar a **próxima edição**, de ingresso em 2028, ainda há tempo para fazer o que quatro semanas não permitem: fechar a base de matemática antes de treinar a prova.

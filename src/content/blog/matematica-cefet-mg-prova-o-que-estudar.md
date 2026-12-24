@@ -6,7 +6,7 @@ updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["cefet-mg", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
-precoVigencia: "2026-11"
+precoVigencia: "2026-12"
 faq:
   - q: "Quando saíram o gabarito e o resultado da seleção do CEFET-MG 2027?"
     a: "Pelo Edital nº 491/2026: o caderno de provas e o gabarito preliminar saíram a partir das 20h de 30 de novembro; recursos contra questões e gabarito foram aceitos até 1º de dezembro; o edital marcou o gabarito definitivo para 3 de dezembro, o resultado preliminar para 10 de dezembro e o resultado final para 15 de dezembro, depois das 20h, sem recurso. Mudanças de data são publicadas no portal da Copeve, que vale mais do que este texto."
@@ -23,7 +23,7 @@ faq:
   - q: "A aula é online?"
     a: "É. A aula é individual, ao vivo por videochamada, e funciona desde que tenha lista entre uma e outra. Atendo alunos de qualquer cidade do Brasil."
   - q: "Quanto custa?"
-    a: "Aula online de 50 minutos: R$ 80. Pacote mensal com desconto para frequência semanal. A aula diagnóstica de 30 minutos é gratuita."
+    a: "Aula online de 50 minutos: R$ 60. Pacote mensal com desconto para frequência semanal. A aula diagnóstica de 30 minutos é gratuita."
 ---
 
 **Resposta direta:** a seleção do CEFET-MG para 2027 foi em **fase única**, com um caderno único de **50 questões objetivas** de cinco matérias — português e literatura, matemática, ciências, geografia e história —, aplicado no **domingo, 29 de novembro de 2026**, à tarde, em três horas. A matemática teve **15 das 50 questões**, 30% da nota. Pelo Edital nº 491/2026, o resultado preliminar estava marcado para **10 de dezembro** e o final para **15 de dezembro**; a matrícula é em janeiro de 2027. A consequência prática para quem estuda: aqui não existe uma prova de matemática isolada para treinar, existe **uma prova de resistência de três horas em que a matemática é uma parte** — e é isso que o plano de estudo precisa levar em conta.

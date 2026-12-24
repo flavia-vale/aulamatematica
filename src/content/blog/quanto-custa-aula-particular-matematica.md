@@ -6,16 +6,16 @@ updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["preço", "aula particular", "pais"]
 readingTime: "7 min"
-precoVigencia: "2026-11"
+precoVigencia: "2026-12"
 faq:
   - q: "Qual o valor de uma aula particular de matemática?"
-    a: "Para ensino fundamental e médio, a faixa mais comum vai de R$ 40 a R$ 110 por hora, conforme a formação, a reputação e se a aula é presencial. Ensino superior custa mais, de R$ 80 a R$ 140. Aqui, a aula online de 50 minutos custa R$ 80, valor vigente desde novembro de 2026, e não há aula presencial."
+    a: "Para ensino fundamental e médio, a faixa mais comum vai de R$ 40 a R$ 110 por hora, conforme a formação, a reputação e se a aula é presencial. Ensino superior custa mais, de R$ 80 a R$ 140. Aqui, a aula online de 50 minutos custa R$ 60, valor vigente desde dezembro de 2026, e não há aula presencial."
   - q: "Quanto custa a aula particular do 1º ao 5º ano?"
-    a: "Aqui, o mesmo que nas outras séries: R$ 80 a aula online de 50 minutos, do 1º ano do fundamental ao 3º do ensino médio, valor vigente desde novembro de 2026. Criança pequena costuma precisar de um adulto por perto durante a aula online. A diagnóstica gratuita mostra se o formato serve para ela."
+    a: "Aqui, o mesmo que nas outras séries: R$ 60 a aula online de 50 minutos, do 1º ano do fundamental ao 3º do ensino médio, valor vigente desde dezembro de 2026. Criança pequena costuma precisar de um adulto por perto durante a aula online. A diagnóstica gratuita mostra se o formato serve para ela."
   - q: "Quanto custa 1 hora de aula particular de matemática?"
     a: "Depende de quanto dura a aula de cada professor: muitos dão aulas de 50 minutos e cobram por aula, não por hora. Para comparar, converta para o mesmo tempo e confira o que está incluído, como material, correção de exercício entre as aulas e remarcação."
   - q: "Aula online é mais barata que presencial?"
-    a: "Em geral, sim. Sem deslocamento, o mesmo professor costuma cobrar menos pela mesma aula. Aqui só há aula online, e ela custa R$ 80."
+    a: "Em geral, sim. Sem deslocamento, o mesmo professor costuma cobrar menos pela mesma aula. Aqui só há aula online, e ela custa R$ 60."
   - q: "Quantas aulas são necessárias?"
     a: "Depende do tamanho da lacuna. Para apoio antes de uma prova, de 2 a 4 aulas. Para recuperar um bimestre, de 6 a 10. Para lacuna acumulada de anos anteriores, acompanhamento semanal por um semestre. A aula diagnóstica gratuita serve para dizer em qual dos três casos o aluno está."
 ---
@@ -48,10 +48,10 @@ Duas coisas que esses números mostram e que surpreendem quem está pesquisando.
 
 Minhas aulas são de 50 minutos.
 
-- **Online, para todo o Brasil: R$ 80 por aula**, do 1º ano do fundamental ao 3º do ensino médio. Não há aula presencial.
+- **Online, para todo o Brasil: R$ 60 por aula**, do 1º ano do fundamental ao 3º do ensino médio. Não há aula presencial.
 - **Aula diagnóstica de 30 minutos: gratuita.**
 
-Esses valores valem desde novembro de 2026. Coloco a data de propósito: preço publicado sem data envelhece em silêncio e vira informação errada seis meses depois.
+Esses valores valem desde dezembro de 2026. Coloco a data de propósito: preço publicado sem data envelhece em silêncio e vira informação errada seis meses depois.
 
 Se você me encontrar em alguma plataforma de aula particular com valor diferente, o valor que vale é o daqui.
 

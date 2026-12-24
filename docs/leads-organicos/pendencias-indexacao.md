@@ -368,3 +368,18 @@ acima ficam como histórico.
 | `/aulas-de-matematica-online` | recebe a página de BH por redirecionamento; preço R$ 80 | pendente | |
 | `/professor-particular-de-matematica` | preço R$ 80, sem presencial | pendente | |
 | `/blog/quanto-custa-aula-particular-matematica` | preço R$ 80, sem presencial | pendente | |
+
+## Entrega de 2026-12-23 — textos vencidos e 1º ao 5º ano
+
+**Pedir só depois do deploy**, nesta ordem.
+
+| Rota | Motivo do pedido | Pedido em | Indexada? |
+|---|---|---|---|
+| `/blog/matematica-coltec-ufmg-como-preparar` | dizia que as inscrições ainda iam até 8 de outubro | pendente | |
+| `/blog/matematica-cefet-mg-prova-o-que-estudar` | resultado falado no futuro | pendente | |
+| `/blog/matematica-colegio-militar-bh-exame-intelectual` | resultado falado no futuro | pendente | |
+| `/blog/quanto-custa-aula-particular-matematica` | pergunta sobre 1º ao 5º ano | pendente | |
+| `/reforco-escolar-matematica` | 1º ao 5º ano | pendente | |
+| `/professor-particular-de-matematica` | 1º ao 5º ano | pendente | |
+| `/` | 1º ao 5º ano | pendente | |
+| `/sobre` | 1º ao 5º ano | pendente | |

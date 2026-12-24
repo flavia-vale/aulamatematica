@@ -2,16 +2,16 @@
 title: "Matemática do Coltec 2027: o que cai e como preparar"
 description: "A prova do Coltec tem 10 questões de matemática com peso 2 e elimina quem zera. O que o edital cobra, e um plano de estudo. A prova de 2027 foi em 22 de novembro de 2026."
 publishedAt: 2026-09-18
-updatedAt: 2026-12-03
+updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["coltec", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
 precoVigencia: "2026-11"
 ---
 
-**Resposta direta:** a prova do Coltec cobra a matemática do ensino fundamental inteiro em 10 questões, e elas têm **peso 2** — o mesmo de português e o dobro de ciências, história e geografia. Quem tira zero em matemática está eliminado, independentemente do resto. A prova de 2027 é em **22 de novembro de 2026**, e as inscrições vão até **8 de outubro**. Quem começa a se preparar agora tem cerca de nove semanas, o que dá para um plano sério — desde que ele comece pelo diagnóstico e não pelo conteúdo do 9º ano.
+**Resposta direta:** a prova do Coltec cobra a matemática do ensino fundamental inteiro em 10 questões, e elas têm **peso 2** — o mesmo de português e o dobro de ciências, história e geografia. Quem tira zero em matemática está eliminado, independentemente do resto. A prova da seleção de 2027 foi em **22 de novembro de 2026**, e o cronograma do edital previa o resultado final para **11 de dezembro**. Quem vai prestar a próxima tem tempo para um plano sério, desde que ele comece pelo diagnóstico e não pelo conteúdo do 9º ano.
 
-Este texto é o que eu explico para as famílias que me procuram nessa situação: o que o edital cobra, como saber de onde o seu filho parte, e o que fazer com as semanas que sobraram.
+Este texto é o que eu explico para as famílias que me procuram nessa situação: o que o edital cobra, como saber de onde o seu filho parte, e como organizar o estudo até a prova.
 
 ## O que a seleção do Coltec é, em números
 
@@ -42,6 +42,12 @@ Duas leituras saem daí. A primeira: **matemática e português decidem a prova.
 
 Confirme sempre os números no edital do ano em `coltec.ufmg.br` antes de organizar qualquer coisa. Datas, pesos e quantidade de questões mudam entre edições, e este texto descreve a edição de 2027.
 
+## Se o seu filho já fez a prova
+
+O edital de 2027 (nº 1944/2026) previa, depois da prova: gabarito final em 8 de dezembro e **resultado final em 11 de dezembro de 2026**. Convocação, matrícula e chamadas de excedentes têm prazo próprio: confira no site do Coltec, que vale mais do que este texto.
+
+Tenha ele passado ou não, a prova corrigida é o melhor diagnóstico que existe. Refaça as 10 questões de matemática sem olhar a resolução e anote, em cada erro, se foi conteúdo, conta, leitura do enunciado ou tempo. O que for conteúdo de anos anteriores precisa ser fechado antes do 1º ano do ensino médio, em qualquer escola.
+
 ## O que o programa de matemática cobra
 
 O conteúdo programático de matemática do edital reúne: conjuntos numéricos, unidades de medida, razão e proporção, porcentagem, cálculo algébrico, equações, inequações, geometria plana, funções, estatística descritiva e raciocínio lógico.
@@ -60,9 +66,9 @@ Isso não é detalhe de método, é o que decide o plano. Boa parte dos alunos q
 
 O diagnóstico responde a pergunta que muda tudo: dá para ir direto ao treino no formato da prova, ou é preciso fechar duas ou três portas antes?
 
-## Um plano para nove semanas
+## Um plano para as nove semanas antes da prova
 
-Este é o desenho que eu uso quando o aluno chega em setembro com base razoável. Se o diagnóstico encontrar lacunas em mais de três temas, ele muda: a base entra na frente e o treino cronometrado encolhe.
+Este é o desenho que eu uso na reta final, quando o aluno chega com base razoável. A data da próxima prova sai no edital: conte nove semanas para trás a partir dela. Quem começa antes disso usa o tempo a mais para fechar a base. Se o diagnóstico encontrar lacunas em mais de três temas, ele muda: a base entra na frente e o treino cronometrado encolhe.
 
 1. **Semanas 1 e 2 — aritmética que sustenta o resto.** Frações, decimais, porcentagem, razão e proporção, sempre dentro de problema em texto. Não é revisão de 7º ano por nostalgia: é que esses quatro aparecem dentro das questões dos outros temas.
 2. **Semanas 3 a 5 — álgebra e funções.** Cálculo algébrico, equações e inequações do 1º e do 2º grau, sistemas, função afim. Sempre partindo do enunciado, nunca da equação já montada — montar é o que a prova cobra.
@@ -89,7 +95,7 @@ Vale dizer uma coisa impopular: entrar no Coltec sem base fechada não é um bom
 Não para fechar a base — é o momento ideal para isso, porque sobra tempo. Um semestre de aula quinzenal no 8º ano deixa o 9º inteiro livre para o treino no formato da prova. O que não faz sentido é treinar prova antiga um ano e meio antes.
 
 **Nove semanas dão conta?**
-Dão, se a base estiver razoável e o aluno fizer as listas. Se o diagnóstico mostrar lacunas em vários anos, nove semanas dão para uma preparação honesta, não para uma completa — e é melhor saber disso em setembro do que em novembro. É exatamente o que a aula diagnóstica gratuita serve para responder, antes de a família gastar qualquer coisa.
+Dão, se a base estiver razoável e o aluno fizer as listas. Se o diagnóstico mostrar lacunas em vários anos, nove semanas dão para uma preparação honesta, não para uma completa — e é melhor saber disso no começo do plano do que na véspera. É exatamente o que a aula diagnóstica gratuita serve para responder, antes de a família gastar qualquer coisa.
 
 **A aula é online?**
 É, ao vivo e individual, e funciona desde que tenha lista entre uma e outra. Atendo alunos de qualquer cidade do Brasil.

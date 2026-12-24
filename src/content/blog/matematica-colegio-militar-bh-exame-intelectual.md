@@ -2,20 +2,20 @@
 title: "Colégio Militar de BH: piso de 50% em matemática e plano para a próxima edição"
 description: "O Exame Intelectual dos Colégios Militares exige 50% dos pontos em matemática. O que fazer depois da prova de 18 de outubro e como se preparar para a próxima edição."
 publishedAt: 2026-09-18
-updatedAt: 2026-12-03
+updatedAt: 2026-12-23
 author: "Taciane Andrade"
 tags: ["colégio militar", "prova de admissão", "ensino fundamental", "belo horizonte"]
 readingTime: "9 min"
 precoVigencia: "2026-11"
 faq:
-  - q: "Quando sai o resultado do Exame Intelectual de 18 de outubro?"
-    a: "Pelo calendário divulgado para o processo seletivo 2026/2027, o gabarito preliminar sai a partir de 19 de outubro, os recursos vão de 20 a 21 de outubro, o resultado parcial da prova objetiva sai em 13 de novembro, o da produção textual em 27 de novembro e o resultado final do exame intelectual em 11 de dezembro de 2026. Confira sempre no site do concurso, porque o calendário pode ser retificado."
-  - q: "Meu filho fez a prova este ano e não passou. Vale tentar de novo?"
+  - q: "Quando saiu o resultado do Exame Intelectual de 18 de outubro?"
+    a: "Pelo calendário divulgado para o processo seletivo 2026/2027, as datas previstas eram: gabarito preliminar em 19 de outubro, recursos em 20 e 21 de outubro, resultado parcial da prova objetiva em 13 de novembro, da produção textual em 27 de novembro e resultado final do exame intelectual em 11 de dezembro de 2026. Confira sempre no site do concurso, porque o calendário pode ser retificado."
+  - q: "Meu filho fez a prova de 2026 e não passou. Vale tentar de novo?"
     a: "Vale, se ele ainda estiver na idade e na série de ingresso da próxima edição, o que precisa ser conferido no edital. E a prova feita é o melhor ponto de partida que existe: com o gabarito, dá para ver em quais temas os pontos foram perdidos e se a distância até o piso de 50% em matemática era pequena ou grande."
   - q: "Quando abre o próximo edital?"
-    a: "Ainda não há data oficial. Neste ano, o edital saiu no Diário Oficial em 31 de julho e a prova foi em 18 de outubro. Se o calendário se repetir, o próximo edital sai por volta de julho ou agosto de 2027, com a prova em outubro de 2027. Até lá, isto é uma estimativa, não uma data."
-  - q: "Quem vai prestar a próxima edição?"
-    a: "Quem vai entrar no 6º ano em 2028, que hoje está no 4º ano, e quem vai entrar no 1º ano do ensino médio em 2028, que hoje está no 8º ano. As regras de idade e de série estão no edital de cada ano."
+    a: "Ainda não há data oficial. Em 2026, o edital saiu no Diário Oficial em 31 de julho e a prova foi em 18 de outubro. Se o calendário se repetir, o próximo edital sai por volta de julho ou agosto de 2027, com a prova em outubro de 2027. Até lá, isto é uma estimativa, não uma data."
+  - q: "Quem pode prestar a próxima edição?"
+    a: "Quem vai entrar no 6º ano em 2028, que estava no 4º ano em 2026, e quem vai entrar no 1º ano do ensino médio em 2028, que estava no 8º ano em 2026. As regras de idade e de série estão no edital de cada ano."
   - q: "A preparação serve para Coltec e CEFET-MG também?"
     a: "Serve, porque as três seleções cobram a matemática do ensino fundamental e acontecem em datas diferentes no segundo semestre. O que muda é o formato de cada prova, que precisa ser treinado separadamente."
   - q: "A aula é online?"
@@ -24,7 +24,7 @@ faq:
     a: "Aula online de 50 minutos: R$ 80. Pacote mensal com desconto. A aula diagnóstica de 30 minutos é gratuita."
 ---
 
-**Resposta direta:** o Exame Intelectual do processo seletivo dos Colégios Militares para 2027 foi aplicado em **18 de outubro de 2026**. Para quem fez a prova, o que vem agora é o gabarito, o prazo de recurso e os resultados, entre outubro e dezembro. Para quem vai prestar a **próxima edição**, de ingresso em 2028, há cerca de um ano pela frente, e um ano é tempo para fazer o que quatro semanas não permitem: fechar a base de matemática antes de treinar a prova.
+**Resposta direta:** o Exame Intelectual do processo seletivo dos Colégios Militares para 2027 foi aplicado em **18 de outubro de 2026**. O calendário previa o resultado final para 11 de dezembro. Para quem vai prestar a **próxima edição**, de ingresso em 2028, ainda há tempo para fazer o que quatro semanas não permitem: fechar a base de matemática antes de treinar a prova.
 
 As datas e regras abaixo descrevem a edição 2026/2027. Confira sempre no edital e no site do concurso, em `concurso.cmbh.eb.mil.br`, antes de organizar qualquer coisa.
 
@@ -40,10 +40,7 @@ Pelo calendário divulgado para esta edição:
 | Resultado parcial da produção textual | 27 de novembro |
 | Resultado final do exame intelectual | 11 de dezembro |
 
-Duas coisas valem a pena enquanto os resultados não saem:
-
-1. **Corrigir a prova com o gabarito, questão por questão**, e anotar em quais temas os pontos foram perdidos. Se o resultado não vier, essa lista é o ponto de partida mais preciso para a próxima tentativa.
-2. **Não parar de estudar se ainda houver CEFET-MG ou Coltec pela frente.** As duas seleções acontecem em novembro e cobram a mesma matemática do fundamental. A reta final está em [Matemática do CEFET-MG](/blog/matematica-cefet-mg-prova-o-que-estudar) e [Matemática do Coltec](/blog/matematica-coltec-ufmg-como-preparar).
+Uma coisa vale a pena, tenha ele passado ou não: **corrigir a prova com o gabarito, questão por questão**, e anotar em quais temas os pontos foram perdidos. Se o resultado não veio, essa lista é o ponto de partida mais preciso para a próxima tentativa. Ela também serve para as outras seleções que cobram a matemática do fundamental: veja [Matemática do CEFET-MG](/blog/matematica-cefet-mg-prova-o-que-estudar) e [Matemática do Coltec](/blog/matematica-coltec-ufmg-como-preparar).
 
 ## A regra que define a estratégia
 
@@ -55,10 +52,10 @@ A consequência prática: **ir muito bem em português não compensa ficar abaix
 
 A edição de ingresso em 2028 é para:
 
-- quem vai entrar no **6º ano em 2028**, que hoje está no **4º ano**;
-- quem vai entrar no **1º ano do ensino médio em 2028**, que hoje está no **8º ano**.
+- quem vai entrar no **6º ano em 2028**, que estava no **4º ano** em 2026;
+- quem vai entrar no **1º ano do ensino médio em 2028**, que estava no **8º ano** em 2026.
 
-Ainda não há edital. Neste ano, ele saiu no Diário Oficial em 31 de julho e a prova foi em 18 de outubro. Se o calendário se repetir, o próximo edital sai por volta de julho ou agosto de 2027, com a prova em outubro de 2027. É uma estimativa, não uma data: confirme quando o edital sair.
+Ainda não há edital. Em 2026, ele saiu no Diário Oficial em 31 de julho e a prova foi em 18 de outubro. Se o calendário se repetir, o próximo edital sai por volta de julho ou agosto de 2027, com a prova em outubro de 2027. É uma estimativa, não uma data: confirme quando o edital sair.
 
 ## Um ano de preparação, em três fases
 
@@ -86,6 +83,6 @@ E o que não fazer nessa fase: começar conteúdo novo na terceira semana, troca
 
 ## Por onde eu começo
 
-Com 30 minutos de diagnóstico, gratuitos: questões no estilo da prova, uma por tema, para localizar as lacunas ativas e estimar a distância até o piso de 50% em matemática. Para quem fez a prova este ano, o diagnóstico parte da própria prova corrigida, que é o retrato mais fiel que existe.
+Com 30 minutos de diagnóstico, gratuitos: questões no estilo da prova, uma por tema, para localizar as lacunas ativas e estimar a distância até o piso de 50% em matemática. Para quem fez a prova em 2026, o diagnóstico parte da própria prova corrigida, que é o retrato mais fiel que existe.
 
 Comece pela [aula diagnóstica gratuita](/contato).

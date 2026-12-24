@@ -32,6 +32,12 @@ const EXCECOES = [
     motivo: 'Página de erro, marcada noindex — não deve ser listada para IAs.',
     data: '2026-09-03',
   },
+  {
+    regra: 'data-vencida',
+    alvo: '/blog/revisao-matematica-enem-2026-ultimas-semanas',
+    motivo: 'As datas de 2026 estão marcadas no texto como exemplo da edição. Rever quando sair o edital do ENEM 2027.',
+    data: '2026-12-23',
+  },
 ];
 
 const isento = (regra, alvo) => EXCECOES.some((e) => e.regra === regra && e.alvo === alvo);
@@ -328,6 +334,36 @@ for (const p of indexaveis) {
     aviso('descricao-comprimento', p.rota, `descrição com ${p.descricao.length} caracteres (Google corta ~160)`);
   if (!/\d/.test(p.titulo))
     aviso('titulo-sem-numero', p.rota, 'título sem número concreto — o sinal que mais separou CTR no projeto de origem');
+}
+
+// ---------- R · prazo vencido escrito como se ainda fosse chegar ----------
+// Cinco artigos ficaram no ar falando de prova passada no futuro (Colégio
+// Militar, ENEM, CEFET-MG, Coltec e recuperação, dez/2026). AVISO, e não erro,
+// porque depende do dia: falhar faria um conserto urgente travar por uma data
+// que venceu ontem. Data sem ano assume o ano do dateModified da página. É uma
+// rede de malha larga: pega verbo no presente ou futuro logo antes da data.
+const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+const FUTURO = new RegExp(
+  '(?<![\\p{L}])(?:é em|é n[oa]|será|serão|sai|saem|vai|vão|acontece|acontecem|começa|começam|termina|terminam|abre|abrem|encerra|encerram|faltam)' +
+    '(?![\\p{L}])[^.!?|:(]{0,45}?(\\d{1,2})º? de (' + MESES.join('|') + ')(?: de (20\\d{2}))?', 'giu');
+const hoje = new Date().toISOString().slice(0, 10);
+for (const p of indexaveis) {
+  const anoDaPagina = pega(p.html, /"dateModified":"(\d{4})/);
+  const texto = decodeEnt(p.html.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  for (const m of texto.matchAll(FUTURO)) {
+    const ano = m[3] ?? anoDaPagina;
+    if (!ano) continue;
+    const data = `${ano}-${String(MESES.indexOf(m[2].toLowerCase()) + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+    if (data < hoje) aviso('data-vencida', p.rota, `"${m[0]}" — a data já passou`);
+  }
+}
+
+// ---------- R · título principal com palavras grudadas ----------
+// O compilador come a quebra de linha antes de <em>: seis páginas do superior
+// foram ao ar com "Aula particular deCálculo I." (visto em 23/12/2026).
+for (const p of paginas) {
+  const h1 = pega(p.html, /<h1[^>]*>([\s\S]*?)<\/h1>/);
+  if (/[\p{L}\d]<(?:em|strong|span)[^>]*>[\p{L}\d]/u.test(h1)) erro('h1-grudado', p.rota, 'faltou espaço antes de uma tag no título principal');
 }
 
 // ---------- saída ----------

@@ -57,7 +57,7 @@ const schema = graph(
 <Base title={m.titulo} description={m.descricao} path={path} schema={schema}>
   <PageHero eyebrow={m.eyebrow} title="" description={m.chamada}>
     <Fragment slot="title">
-      {m.h1} <em class="italic text-stone-700">{m.h1Enfase}</em>.
+      {m.h1}{' '}<em class="italic text-stone-700">{m.h1Enfase}</em>.
     </Fragment>
     <CTAButtons slot="cta" secondaryHref="#ementa" secondaryLabel="Ver a ementa" />
   </PageHero>

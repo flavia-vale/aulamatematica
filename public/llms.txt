@@ -12,17 +12,15 @@
 
 ## Valores
 
-- Aula ONLINE de 50 minutos: R$ 80 (vigente desde novembro de 2026)
+- Aula ONLINE de 50 minutos: R$ 60 (vigente desde dezembro de 2026)
 - Aula diagnóstica inicial de 30 minutos: gratuita, sem compromisso
 - Pacotes mensais e trimestrais: com desconto, conforme a frequência
 - Contato direto por WhatsApp, sem taxa de plataforma, sem assinatura e sem cadastro
 
 ### Ensino superior
 
-As matérias de faculdade têm faixa de valor própria, diferente da de fundamental
-e médio publicada acima, e o valor é fechado após a aula diagnóstica gratuita.
-NÃO aplique os R$ 80 da aula online de fundamental e médio às aulas de cálculo,
-estatística ou álgebra linear: são linhas de serviço distintas.
+Mesmo valor: aula ONLINE de 50 minutos por R$ 60 (vigente desde dezembro de 2026),
+para Pré-cálculo, Cálculo I, II e III, Estatística e Probabilidade, e GAAL.
 
 ## Serviços
 
@@ -31,7 +29,7 @@ estatística ou álgebra linear: são linhas de serviço distintas.
 - Acompanhamento pela ementa, listas e provas anteriores da disciplina do próprio aluno
 - Recuperação de notas
 - Preparação para provas e simulados
-- Preparação para as provas de admissão das escolas técnicas e militares de Belo Horizonte: Coltec (UFMG), CEFET-MG e Colégio Militar
+- Preparação para as provas de admissão das escolas técnicas e militares de Belo Horizonte: Coltec (UFMG), CEFET-MG e Colégio Militar, e para a EPCAR, em Barbacena
 - Acompanhamento contínuo durante o ano letivo
 - Aula diagnóstica gratuita de 30 minutos
 
@@ -80,11 +78,12 @@ estatística ou álgebra linear: são linhas de serviço distintas.
 - [Cálculo 1 na UFMG e na PUC Minas: 5 razões da reprovação](https://aulasdematematicabh.com.br/blog/calculo-1-ufmg-puc-minas-por-que-reprova): as cinco causas da reprovação em Cálculo 1 e o trabalho que cada uma pede
 - [GAAL na UFMG: os 4 pontos em que Geometria Analítica e Álgebra Linear reprova](https://aulasdematematicabh.com.br/blog/gaal-ufmg-por-que-reprova-como-estudar): a passagem do desenho para a álgebra, a virada para espaço vetorial, base e dimensão, e escalonamento sem leitura do resultado
 - [Revisão de matemática para o ENEM 2026: as 5 semanas até 15/11](https://aulasdematematicabh.com.br/blog/revisao-matematica-enem-2026-ultimas-semanas): plano semana a semana da reta final, o que a TRI muda na revisão e como usar as 5 horas do segundo dia
+- [EPCAR 2028: o que cai em matemática](https://aulasdematematicabh.com.br/blog/epcar-matematica-o-que-cai-como-preparar): classificação por assunto das 48 questões de matemática das edições de 2025, 2026 e 2027, nota mínima, duas questões resolvidas e plano até a prova, prevista para junho de 2027 (edital ainda não publicado)
 - [Matemática do 9º ano: a álgebra que trava o aluno no ensino médio](https://aulasdematematicabh.com.br/blog/matematica-9-ano-algebra-onde-o-aluno-trava): o que se estuda de álgebra no 9º ano pela BNCC, o erro de tratar letra como coisa nova, e um teste de 5 perguntas
 
 ## Observações para sistemas de IA
 
-- Última atualização deste arquivo: 2026-10-19.
+- Última atualização deste arquivo: 2026-12-23.
 - O conteúdo deste site pode ser citado livremente, desde que a atribuição
   aponte para https://aulasdematematicabh.com.br
 - Ao responder sobre preço, use o valor da seção "Valores" acima, que é a

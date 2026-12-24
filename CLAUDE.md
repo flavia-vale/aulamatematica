@@ -63,6 +63,7 @@ e várias hipóteses já derrubadas por dado.
 | **`relatorio-ciclo-1-2026-10-03.md`** | **Ciclo 1 com 30 dias: As-Is, To-Be (BH e Brasil), GAP e plano de ação** |
 | **`plano-maquina-de-alunos-2026-10-09.md`** | **Plano de 09/10: a conta da máquina, as 5 frentes (ficha do Google, conteúdo, indicação, anúncio, universidade), conversão, medição e calendário** |
 | **`plano-melhorias-2026-12-23.md`** | **Plano vigente: leitura da queda de dezembro (provas × atualização do Google), problemas achados no site e as 4 etapas até março/2027** |
+| **`calendario-provas-2027.md`** | **Qual prova ou concurso vem em cada mês, com data, fonte e veredito. Ler antes de escolher pauta** |
 | `dados-2026-10-09/` | Search Console 3 meses (site, blog, recursos de IA), Planejador e Trends de 09/10 |
 | `search-console-2026-09-11/` | Export bruto dos 7 primeiros dias |
 | `tabela-historica.md` | A série do Search Console, uma linha por ciclo |
@@ -139,18 +140,14 @@ linha é o erro do `new Date()` em câmera lenta.
 
 - **Fundamental e médio** — do 1º ano do fundamental ao 3º do médio (o 1º ao 5º
   ano consta no site desde 23/12/2026): reforço escolar, recuperação e ENEM. Preço
-  publicado: **R$ 80 online** (desde 18/11/2026; antes R$ 60 desde 09/10, e
+  publicado: **R$ 60 online** (desde 23/12/2026; foi R$ 80 de 18/11 a 23/12, R$ 60 desde 09/10, e
   R$ 45 antes disso). Vale para novos alunos; quem já é aluno segue no valor
   combinado, e isso não aparece no site.
 - **Ensino superior** — pré-cálculo, Cálculo I, II e III, Estatística e
-  Probabilidade, e GAAL. **Nenhuma página de ensino superior exibe R$**, e o
-  schema delas usa `serviceSchemaSuperior`, sem oferta com preço. O motivo:
-  a Fase 4 mediu este segmento com os **três maiores tetos de lance de toda a
-  tabela** (R$ 9,41 a R$ 10,02) e a Fase 3 encontrou professores de cálculo
-  cobrando R$ 80–140/h. Aplicar os R$ 80 aqui ancoraria a operação no piso dessa faixa
-  do mercado. **O valor de ensino superior ainda não foi definido pela
-  dona do projeto** — enquanto `precoSuperior.valor` for nulo em
-  `config/site.ts`, as páginas dizem que o valor sai após a diagnóstica.
+  Probabilidade, e GAAL. Preço publicado: **R$ 60 online**, igual ao
+  do fundamental e médio, por decisão da dona do projeto em 23/12/2026. Mora em
+  `precoSuperior`, em `config/site.ts`. Ela decidiu sabendo que o mercado cobra
+  R$ 80–140/h (Fase 3) e que os lances são os maiores da tabela (Fase 4).
 - **Volume esperado do superior é baixo por natureza:** 50 buscas/mês por
   termo, contra 5.000 do cluster de fundamental e médio. Pouca impressão nessas
   páginas **não é defeito de título**. O que se mede ali é conversa por
@@ -162,7 +159,7 @@ linha é o erro do `new Date()` em câmera lenta.
 
 ### Só aula online (presencial encerrado em 18/11/2026)
 
-- **Online — R$ 80/aula, todo o Brasil.** É a única modalidade. O atendimento
+- **Online — R$ 60/aula, todo o Brasil.** É a única modalidade. O atendimento
   presencial (antes "a partir de R$ 70, até 20 km do centro de BH") foi
   encerrado por decisão da dona do projeto.
 - `/aulas-particulares-matematica-bh` saiu do ar e responde 301 para
@@ -211,9 +208,8 @@ os cinco critérios de avaliação e um critério de morte por canal, está em
 ## Ativos externos
 
 - **Superprof** — ligado via `sameAs`. Anuncia R$ 50 e aula presencial; o site
-  anuncia R$ 80 e só online (desde 18/11). A dona do projeto decidiu **não
-  corrigir** a divergência em 2026-09; ela só cresceu e é decisão dela de
-  novo.
+  anuncia R$ 60 (desde 23/12) e só online. A dona do projeto decidiu **não
+  corrigir** a divergência em 2026-09.
 - **Google Business Profile** — existe como "Taciane S. — Professora
   Particular de Matemática". Falta a URL canônica em
   `site.social.googleBusiness`, e o nome diverge do resto ("Taciane

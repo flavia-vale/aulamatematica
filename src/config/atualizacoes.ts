@@ -44,6 +44,7 @@ export const atualizacoes: Record<string, string> = {
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial (título, FAQ e schema sem BH).
   // 23/12: atendimento do 1º ao 5º ano passou a constar.
+  // 23/12: preço de volta a R$ 60.
   '/': '2026-12-23',
 
   // Criada em 17/09 para o termo sem qualificador. Em 18/09: a nota sobre o
@@ -52,6 +53,7 @@ export const atualizacoes: Record<string, string> = {
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial.
   // 23/12: atendimento do 1º ao 5º ano passou a constar.
+  // 23/12: preço de volta a R$ 60.
   '/professor-particular-de-matematica': '2026-12-23',
 
   // /aulas-particulares-matematica-bh saiu do ar em 18/11/2026 (fim do
@@ -61,7 +63,8 @@ export const atualizacoes: Record<string, string> = {
   // Bloco de leitura relacionada em 16/09.
   // 09/10: preço novo (online R$ 60, presencial a partir de R$ 70).
   // 18/11: preço R$ 80; tabela deixou de comparar com o presencial.
-  '/aulas-de-matematica-online': '2026-11-18',
+  // 23/12: preço de volta a R$ 60.
+  '/aulas-de-matematica-online': '2026-12-23',
 
   // Bloco de leitura relacionada em 16/09; em 18/09 ganhou os artigos das
   // provas de admissão e o de atividades para casa.
@@ -73,6 +76,7 @@ export const atualizacoes: Record<string, string> = {
   // 19/10: cartão do Colégio Militar atualizado depois da prova de 18/10.
   // 18/11: preço R$ 80 e fim do presencial.
   // 23/12: atendimento do 1º ao 5º ano passou a constar.
+  // 23/12: preço de volta a R$ 60.
   '/reforco-escolar-matematica': '2026-12-23',
 
   // Bloco de leitura relacionada em 16/09. Em 18/09 NÃO mudou: os artigos de
@@ -80,7 +84,8 @@ export const atualizacoes: Record<string, string> = {
   // 09/10: preço novo (online R$ 60, presencial a partir de R$ 70).
   // 09/10: artigo de revisão do ENEM 2026 na leitura relacionada.
   // 18/11: preço R$ 80 e fim do presencial.
-  '/enem-matematica': '2026-12-03',
+  // 23/12: preço de volta a R$ 60.
+  '/enem-matematica': '2026-12-23',
 
   // Linha de ensino superior aberta em 17/09. Em 18/09 as sete ganharam o
   // bloco de leitura relacionada com o artigo de Cálculo 1 — a primeira porta
@@ -95,12 +100,13 @@ export const atualizacoes: Record<string, string> = {
   '/aulas-particulares-ensino-superior': '2026-12-23',
   // 09/10: as seis páginas de matéria ganharam o artigo de GAAL na leitura relacionada.
   // 18/11: fim do presencial (descrição, FAQ e bloco de modalidade).
-  '/aula-particular-de-pre-calculo': '2026-11-18',
-  '/aula-particular-de-calculo-1': '2026-11-18',
-  '/aula-particular-de-calculo-2': '2026-11-18',
-  '/aula-particular-de-calculo-3': '2026-11-18',
-  '/aula-particular-de-estatistica-e-probabilidade': '2026-11-18',
-  '/aula-particular-de-geometria-analitica-e-algebra-linear': '2026-11-18',
+  // 23/12: preço publicado, R$ 60.
+  '/aula-particular-de-pre-calculo': '2026-12-23',
+  '/aula-particular-de-calculo-1': '2026-12-23',
+  '/aula-particular-de-calculo-2': '2026-12-23',
+  '/aula-particular-de-calculo-3': '2026-12-23',
+  '/aula-particular-de-estatistica-e-probabilidade': '2026-12-23',
+  '/aula-particular-de-geometria-analitica-e-algebra-linear': '2026-12-23',
 
   // Bio reescrita em 17/09 (ensino superior); em 18/09 entrou um artigo novo
   // na leitura relacionada. O bloco "quem mantém este site" é de rodapé, e

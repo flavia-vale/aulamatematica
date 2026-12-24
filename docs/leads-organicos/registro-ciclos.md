@@ -796,3 +796,16 @@ em BH são 173 professores, com preço médio anunciado de R$ 36/h.
    registrada desde o Ciclo 0, e continua não feita.
 3. A Fase 3 do Ciclo 1 devolve alguma citação de um canal **nosso** — perfil do
    Google, Suas Aulas Particulares — e não só do Superprof?
+
+## 23/12/2026 — Preço do fundamental e médio volta a R$ 60
+
+Decisão da dona do projeto. Ficou a R$ 80 de 18/11 a 23/12. Não há como dizer se os R$ 80
+afastaram alguém: a planilha de conversas não existe e o analytics está desligado.
+Efeito no registro de fatos errados: a IA que diz "R$ 60" (linha 2) volta a estar
+certa no preço, mas não no presencial.
+
+## 23/12/2026 — Preço da faculdade publicado e pauta da EPCAR
+
+- As sete páginas de faculdade passam a mostrar R$ 60 por aula online de 50 minutos.
+- Artigo novo da EPCAR, a primeira seleção do ano para quem está no 9º ano. Motivo,
+  alternativas descartadas e critério de leitura em `calendario-provas-2027.md`.

@@ -2,13 +2,13 @@
 title: "Revisão de matemática para o ENEM: plano de 5 semanas, com o que deixar de lado"
 description: "Plano semana a semana para as últimas 5 semanas antes da prova de matemática do ENEM. Escrito para a edição de 15 de novembro de 2026; a lógica vale para a próxima."
 publishedAt: 2026-10-09
-updatedAt: 2026-12-04
+updatedAt: 2026-12-23
 author: "Taciane Andrade"
 image: "/blog/revisao-matematica-enem-2026-ultimas-semanas.webp"
 imageAlt: "Mesa de estudo com caderno de erros, prova impressa, caneta preta e um calendário com a data da prova circulada em verde."
 tags: ["enem", "enem 2026", "revisão", "ensino médio"]
 readingTime: "9 min"
-precoVigencia: "2026-11"
+precoVigencia: "2026-12"
 faq:
   - q: "Quando é a prova de matemática do ENEM?"
     a: "No segundo domingo de aplicação, junto com Ciências da Natureza. Em 2026 foi em 15 de novembro; o primeiro domingo, 8 de novembro, teve Linguagens, Ciências Humanas e Redação. Até o fim de novembro de 2026 o Inep não tinha divulgado o calendário de 2027: confira as datas no edital antes de contar as semanas."
@@ -118,4 +118,4 @@ A ordem entre natureza e matemática é escolha sua, mas decida **antes**, no si
 
 Nesta altura, o formato que mais rende é curto e focado. Na primeira conversa, uma [aula diagnóstica gratuita](/contato) de 30 minutos, eu olho a sua tabela de erros (ou uma prova anterior feita na hora) e digo onde estão os pontos que dá para recuperar até a prova. Depois, as aulas vão só nesses pontos, com simulado corrigido entre uma e outra.
 
-A aula online de 50 minutos custa R$ 80 e atende todo o Brasil. Mais sobre como eu trabalho a preparação para o ENEM em [aulas de matemática para o ENEM](/enem-matematica), e, para quem ainda tem meses pela frente, o [plano de 6 meses](/blog/como-estudar-matematica-enem).
+A aula online de 50 minutos custa R$ 60 e atende todo o Brasil. Mais sobre como eu trabalho a preparação para o ENEM em [aulas de matemática para o ENEM](/enem-matematica), e, para quem ainda tem meses pela frente, o [plano de 6 meses](/blog/como-estudar-matematica-enem).

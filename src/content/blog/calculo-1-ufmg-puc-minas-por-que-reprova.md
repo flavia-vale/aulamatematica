@@ -2,7 +2,8 @@
 title: "Cálculo 1 na UFMG e na PUC Minas: 5 razões da reprovação"
 description: "Por que Cálculo 1 reprova tanto nos cursos de exatas, o que quase sempre é a causa real, e o que fazer quando a prova está perto e o semestre já andou."
 publishedAt: 2026-09-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-23
+precoVigencia: "2026-12"
 author: "Taciane Andrade"
 image: "/blog/calculo-1-ufmg-puc-minas-por-que-reprova.webp"
 imageAlt: "Livro de cálculo aberto em gráficos de curvas e uma folha de contas com uma linha circulada em verde, sob a luz de uma luminária."
@@ -93,7 +94,7 @@ Se o semestre já está perdido pela frequência ou pelas notas, o trabalho hone
 
 ## Por onde começar
 
-A primeira conversa é uma aula diagnóstica de 30 minutos, gratuita, e nela a pergunta é só uma: **onde a conta quebra?** A partir dessa resposta a gente decide se o trabalho é de base, de conceito, de modelagem ou de formato de prova — e quantos encontros isso pede. As aulas de ensino superior têm faixa de valor própria, diferente da de fundamental e médio, e ela é fechada depois da diagnóstica, quando já se sabe do que o caso precisa.
+A primeira conversa é uma aula diagnóstica de 30 minutos, gratuita, e nela a pergunta é só uma: **onde a conta quebra?** A partir dessa resposta a gente decide se o trabalho é de base, de conceito, de modelagem ou de formato de prova — e quantos encontros isso pede. A aula online de 50 minutos custa R$ 60, valor vigente desde dezembro de 2026.
 
 Cálculo 1 quase sempre é cursado junto com GAAL, que reprova por outros motivos. Escrevi sobre ela em [GAAL na UFMG: os 4 pontos em que a disciplina reprova](/blog/gaal-ufmg-por-que-reprova-como-estudar).
 

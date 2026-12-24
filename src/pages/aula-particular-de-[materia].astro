@@ -8,8 +8,7 @@
  * nenhuma delas seja um molde preenchido: páginas quase idênticas disputando
  * o mesmo termo canibalizam, e este projeto já mediu isso.
  *
- * Nenhuma delas exibe R$ enquanto `precoSuperior.valor` for nulo. O motivo
- * está no comentário do config.
+ * O preço vem de `precoSuperior`, em `config/site.ts`.
  */
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
@@ -32,7 +31,7 @@ const outras = materiasSuperior.filter((o) => o.slug !== m.slug);
 
 const faqsComuns = [
   { q: `A aula de ${m.nome} é online ou presencial?`, a: 'Online, ao vivo, por videochamada com lousa digital, para alunos de qualquer cidade do Brasil. Não há aula presencial.' },
-  { q: 'Quanto custa a aula de ensino superior?', a: `As matérias de ensino superior têm faixa própria, diferente da de fundamental e médio, cujo valor é público e está no artigo sobre preço deste site. A faixa de faculdade é fechada depois da aula diagnóstica gratuita de ${site.preco.diagnosticoMin} minutos — quando já se sabe o tamanho do trabalho e a frequência necessária. Falar comigo não custa nada e não passa por plataforma.` },
+  { q: 'Quanto custa a aula de ensino superior?', a: `A aula online de ${precoSuperior.duracaoMin} minutos custa R$ ${precoSuperior.valor}, o mesmo valor do fundamental e médio, vigente desde ${precoSuperior.vigenciaTexto}. A aula diagnóstica de ${site.preco.diagnosticoMin} minutos é gratuita e serve para ver o tamanho do trabalho e a frequência necessária.` },
   { q: 'Como funciona a primeira conversa?', a: `São ${site.preco.diagnosticoMin} minutos, sem custo. Você manda a ementa, a lista ou a prova que está travando, eu vejo você resolver, e no fim digo o que encontrei e o que faria. Só depois disso você decide.` },
 ];
 const faqs = [...m.faqs, ...faqsComuns];
@@ -128,11 +127,9 @@ const schema = graph(
       </article>
     </div>
 
-    {!precoSuperior.valor && (
-      <p class="mt-8 max-w-3xl text-sm leading-relaxed text-stone-600">
-        As matérias de ensino superior têm faixa de valor própria, diferente da de fundamental e médio, cujo valor é público e está em <a href="/blog/quanto-custa-aula-particular-matematica" class="underline">quanto custa uma aula particular</a>. A faixa de faculdade é fechada depois da aula diagnóstica gratuita de {site.preco.diagnosticoMin} minutos, quando já se sabe o tamanho do trabalho. <strong class="text-stone-900">Falar comigo não custa nada, é direto por WhatsApp e não passa por plataforma nenhuma.</strong>
-      </p>
-    )}
+    <p class="mt-8 max-w-3xl text-sm leading-relaxed text-stone-600" data-preco-vigencia={precoSuperior.vigencia}>
+      <strong class="text-stone-900">Aula online de {precoSuperior.duracaoMin} minutos: R$ {precoSuperior.valor}</strong>, valor vigente desde {precoSuperior.vigenciaTexto}. A aula diagnóstica de {site.preco.diagnosticoMin} minutos é gratuita. O contato é direto por WhatsApp e não passa por plataforma nenhuma.
+    </p>
   </section>
 
   <!-- Outras matérias -->

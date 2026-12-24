@@ -101,15 +101,17 @@ export const site = {
    */
   preco: {
     /** Aula online, ao vivo. Atendimento nacional. */
-    online: 80,
+    online: 60,
     duracaoMin: 50,
     diagnosticoMin: 30,
+    // 23/12/2026: de volta a R$ 60, decisão da dona do projeto (o fundamental e
+    // médio ficou a R$ 80 de 18/11 a 23/12).
     // 18/11/2026: online de R$ 60 para R$ 80, decisão da dona do projeto, e
     // fim do atendimento presencial (antes: a partir de R$ 70). Em 09/10 o
     // online tinha subido de R$ 45 para R$ 60. Vale para novos alunos; quem já
     // é aluno segue no valor combinado.
-    vigencia: '2026-11',
-    vigenciaTexto: 'novembro de 2026',
+    vigencia: '2026-12',
+    vigenciaTexto: 'dezembro de 2026',
   },
 
   service: {
@@ -139,15 +141,17 @@ export const site = {
  * produzem **pouca impressão por natureza**. Isso não é defeito de título.
  * O que se mede aqui é conversa por impressão, não volume.
  *
- * `preco` fica NULO de propósito: o valor de ensino superior ainda não foi
- * definido pela dona do projeto, e a faixa de fundamental e médio (R$ 80)
- * ancoraria a operação muito abaixo do mercado desta linha. Enquanto for
- * nulo, as páginas não exibem R$ e o schema não declara oferta com preço.
+ * Preço: R$ 60 desde 23/12/2026, decisão da dona do projeto, igual ao do
+ * fundamental e médio. Até essa data ficava sem valor publicado, porque a faixa
+ * de mercado é mais alta (R$ 80 a R$ 140); o dado foi apresentado e a decisão
+ * foi publicar R$ 60.
  */
-export const precoSuperior: { valor: number | null; vigencia: string | null } = {
-  valor: null,
-  vigencia: null,
-};
+export const precoSuperior = {
+  valor: 60,
+  duracaoMin: 50,
+  vigencia: '2026-12',
+  vigenciaTexto: 'dezembro de 2026',
+} as const;
 
 export interface MateriaSuperior {
   slug: string;

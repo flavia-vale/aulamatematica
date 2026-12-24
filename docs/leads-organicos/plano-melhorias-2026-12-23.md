@@ -132,7 +132,7 @@ Com esse material:
 |---|---|---|
 | 14 | **Seis páginas do superior:** tirar os blocos repetidos (depoimentos, dúvidas comuns e "outras matérias" ficam só na página geral) e incluir o exercício de cada uma | Menos de 50% de texto igual, de preferência menos de 30% |
 | 15 | Trazer a regra `pagina-parecida` do Bem Citado: aviso em 30%, erro em 50%. Só depois do item 14, senão o `check` trava | Regra ativa |
-| 16 | **Recuperação:** reescrever para qualquer época, com quatro caminhos: tenho 3 dias, 1 semana, 1 mês, 2 meses. Trocar o título, que promete "8 semanas" | Taxa de clique acima de 0,6% na próxima temporada |
+| 16 | **Recuperação (feito em 23/12):** reescrever para qualquer época, com quatro caminhos: tenho 3 dias, 1 semana, 1 mês, 2 meses. Trocar o título, que promete "8 semanas" | Taxa de clique acima de 0,6% na próxima temporada |
 | 17 | **Preço:** responder "valor aula particular 1º ao 5º ano" (16 impressões em dezembro, busca nova). Trocar "2026" por "2027" só se os preços do mercado forem conferidos de novo | Sair de 0,25% de cliques |
 | 18 | **Professor particular:** foto, vídeo e o passo a passo da primeira aula. Não mexer no título: a página está subindo | Manter a posição e passar de 3% de cliques |
 

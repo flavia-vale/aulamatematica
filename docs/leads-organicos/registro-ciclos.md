@@ -809,3 +809,12 @@ certa no preço, mas não no presencial.
 - As sete páginas de faculdade passam a mostrar R$ 60 por aula online de 50 minutos.
 - Artigo novo da EPCAR, a primeira seleção do ano para quem está no 9º ano. Motivo,
   alternativas descartadas e critério de leitura em `calendario-provas-2027.md`.
+
+## 23/12/2026 — Recuperação reescrita pelo prazo do aluno, e artigo da OBMEP
+
+- **Recuperação** (item 16 do plano, autorizado pela dona do projeto): título, descrição e
+  texto passam de "últimas 8 semanas" para 1 dia, 3 dias, 1 semana, 1 mês ou mais e volta
+  às aulas. Mesma URL. Base: 3.823 impressões e 23 cliques (0,6%), posição 6,07, no export
+  de 23/12, com buscas como "amanhã tem prova de matematica de recuperação o que eu faço".
+  A busca é sazonal: comparar com a próxima temporada, não com janeiro.
+- **OBMEP**: adiantada de fevereiro. Fontes e classificação em `calendario-provas-2027.md`.

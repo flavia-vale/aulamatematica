@@ -399,3 +399,4 @@ dia, antes deste deploy, foram lidas com R$ 80): `/`,
 | `/blog/epcar-matematica-o-que-cai-como-preparar` | página nova | pendente | |
 | `/aulas-particulares-ensino-superior` | preço publicado, R$ 60 | pendente | |
 | `/aula-particular-de-calculo-1` | preço publicado, R$ 60 | pendente | |
+| `/blog/obmep-primeira-fase-o-que-cai-como-preparar` | página nova | pendente | |

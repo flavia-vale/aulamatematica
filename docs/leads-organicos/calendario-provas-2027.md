@@ -11,7 +11,7 @@ Taciane ensina; quem decide é a família do aluno; ainda não há página nossa
 | Quando publicar | Prova | Datas | Situação | Veredito |
 |---|---|---|---|---|
 | **dezembro/2026** | **EPCAR 2028** (Barbacena, 9º ano) | última: edital 26/02, inscrição 2–23/03, prova 21/06/2026 | edital de 2028 não saiu | **Feito.** `/blog/epcar-matematica-o-que-cai-como-preparar` |
-| fevereiro | OBMEP 2027 (6º ano ao médio) | 2026: inscrição 04/02–16/03 pela escola, 1ª fase 09/06 | calendário de 2027 não saiu | Próxima. Muita busca, pouca compra provável: medir antes no Planejador |
+| **dezembro/2026** | **OBMEP 2027** (6º ano ao médio) | 2026: inscrição 04/02–16/03 pela escola, 1ª fase 09/06 | calendário de 2027 não saiu | **Feito**, adiantado de fevereiro a pedido da Flávia por mais conteúdo. `/blog/obmep-primeira-fase-o-que-cai-como-preparar`. Muita busca, compra incerta: julgar por conversa, não por impressão |
 | março | Colégio Naval 2028 (9º ano) | 2026: edital 01/04, prova em agosto (data só em site de curso) | edital não saiu | Só se a EPCAR der impressão |
 | março | ENCCEJA 2027 | inscrição em maio | já previsto no plano de 09/10 | Reavaliar |
 | maio a agosto | Coltec, CEFET-MG e Colégio Militar 2028 | editais de julho a setembro | já temos as páginas | Atualizar as que existem |
@@ -69,3 +69,16 @@ Classificação das questões, para conferência da Taciane:
 | Proporção, porcentagem, juros | 25, 26, 27 | nenhuma | 26, 31, 32 |
 | Conjuntos | nenhuma | 31 | 20 |
 | Gráficos e tabelas | nenhuma | 22, 23 | nenhuma |
+
+## OBMEP: fontes e classificação
+
+Regulamento e Anexo I da 21ª OBMEP (2026) e soluções oficiais da 1ª fase de 2025. Para
+conferência da Taciane:
+
+| Tipo | Nível 1 | Nível 2 |
+|---|---|---|
+| Lógica e estratégia | 2, 4, 7, 17, 19, 20 | 2, 6, 12, 14, 18, 19 |
+| Números e operações | 1, 3, 6, 10, 14, 16, 18 | 8, 9, 13 |
+| Figuras e medidas | 5, 9, 11, 15 | 1, 3, 5, 10, 11, 16 |
+| Contagem | 13 | 7, 15, 17, 20 |
+| Porcentagem e proporção | 8, 12 | 4 |

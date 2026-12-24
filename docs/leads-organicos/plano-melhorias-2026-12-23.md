@@ -163,13 +163,12 @@ Maps e pedir avaliação às famílias atuais.
 
 ## 5. Decisões da Flávia
 
-**Respostas de 23/12:** preço do superior: "60" (**aguarda confirmação**, ver
-abaixo); atende do 1º ao 5º ano: sim; perfil do Google verificado: sim.
+**Respostas de 23/12:** preço do superior: R$ 60 (confirmado e publicado); atende do 1º ao 5º ano: sim; perfil do Google verificado: sim.
 
-Os R$ 60 não foram publicados porque ficariam abaixo dos R$ 80 do fundamental e
+Os R$ 60 só foram publicados depois da confirmação, porque ficavam abaixo dos R$ 80 do fundamental e
 médio, e o artigo de preço diz que o superior custa mais (R$ 80 a R$ 140 no
-mercado). Se confirmado, muda nas sete páginas do superior, no artigo de preço,
-no JSON-LD e no `llms.txt`.
+mercado). Valem nas sete páginas do
+superior, no artigo de preço, no JSON-LD e no `llms.txt`.
 
 1. **Preço do ensino superior.** Sem ele, as seis páginas terminam em "o valor sai
    depois". Se a linha não for prioridade em 2027, a alternativa ao item 14 é
@@ -180,7 +179,8 @@ no JSON-LD e no `llms.txt`.
 3. **Quantos alunos novos cabem na agenda em fevereiro?** É o teto de tudo.
 
 **Mudança de 23/12:** o preço do fundamental e médio voltou de R$ 80 para R$ 60, por
-decisão da Flávia. O do superior segue sem valor publicado.
+decisão da Flávia. O do superior
+foi confirmado em seguida e publicado no mesmo valor, R$ 60.
 
 ## 6. Como saber se foi o Google
 

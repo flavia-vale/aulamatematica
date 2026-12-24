@@ -1,4 +1,4 @@
-import { site } from '../config/site';
+import { precoSuperior, site } from '../config/site';
 
 /** Perfis externos da professora. Ligar as entidades é o que permite a um
  *  buscador ou a uma IA entender que o site e o perfil são a mesma pessoa —
@@ -224,17 +224,8 @@ export const serviceSchema = (params: {
 });
 
 /**
- * Service de ensino superior — mesma área de atendimento (online, Brasil), SEM oferta de preço.
- *
- * Por que separado: o `serviceSchema` acima declara o preço da aula online,
- * que é o valor de fundamental e médio. Reaproveitá-lo numa página de Cálculo
- * declararia ao Google um preço que não é o desta linha, e ancoraria a
- * operação muito abaixo da faixa de mercado de exatas do ensino superior
- * (R$ 80–140/h, medido na Fase 3).
- *
- * Enquanto `precoSuperior.valor` for nulo, nenhuma oferta com preço é emitida
- * e nenhuma página de ensino superior exibe R$ — o que também mantém a regra
- * `preco-sem-vigencia` da varredura satisfeita sem exceção nominal.
+ * Service de ensino superior. O preço vem de `precoSuperior`, separado do
+ * fundamental e médio para poder mudar sozinho.
  */
 export const serviceSchemaSuperior = (params: {
   name: string;
@@ -246,6 +237,18 @@ export const serviceSchemaSuperior = (params: {
   name: params.name,
   description: params.description,
   url: params.url,
+  offers: [
+    {
+      '@type': 'Offer',
+      name: 'Aula online de ensino superior',
+      price: precoSuperior.valor,
+      priceCurrency: 'BRL',
+      areaServed: { '@type': 'Country', name: 'Brasil' },
+      priceValidUntil: `${Number(precoSuperior.vigencia.slice(0, 4)) + 1}-${precoSuperior.vigencia.slice(5)}-28`,
+      availability: 'https://schema.org/InStock',
+      url: params.url,
+    },
+  ],
   provider: { '@id': BUSINESS_ID },
   areaServed: [{ '@type': 'Country', name: 'Brasil' }],
   audience: { '@type': 'EducationalAudience', educationalRole: 'Estudantes de ensino superior' },

@@ -2,6 +2,8 @@
 title: "GAAL na UFMG: os 4 pontos em que Geometria Analítica e Álgebra Linear reprova"
 description: "Onde o aluno de GAAL costuma travar, por que a disciplina fica difícil de repente no meio do semestre, e como estudar Geometria Analítica e Álgebra Linear com a prova perto."
 publishedAt: 2026-10-09
+updatedAt: 2026-12-23
+precoVigencia: "2026-12"
 author: "Taciane Andrade"
 image: "/blog/gaal-ufmg-por-que-reprova-como-estudar.webp"
 imageAlt: "Folha quadriculada com vetores e um plano desenhados a lápis, um deles em verde, ao lado de um livro de álgebra linear numa mesa de biblioteca."
@@ -88,4 +90,4 @@ A ligação entre as duas aparece mais tarde: em Cálculo III, reta, plano e pro
 
 A primeira conversa é uma [aula diagnóstica gratuita](/contato) de 30 minutos. Nela eu olho a ementa e uma lista da sua turma, e descubro em qual dos quatro pontos você está. A partir daí, as aulas acompanham o calendário de provas da disciplina, com exercícios entre um encontro e outro.
 
-As aulas de ensino superior têm faixa de valor própria, fechada depois da diagnóstica. A ementa completa e os pontos de travamento estão na página de [aula particular de GAAL](/aula-particular-de-geometria-analitica-e-algebra-linear), e as outras matérias do ciclo básico, em [aulas particulares para o ensino superior](/aulas-particulares-ensino-superior).
+A aula online de 50 minutos custa R$ 60, valor vigente desde dezembro de 2026. A ementa completa e os pontos de travamento estão na página de [aula particular de GAAL](/aula-particular-de-geometria-analitica-e-algebra-linear), e as outras matérias do ciclo básico, em [aulas particulares para o ensino superior](/aulas-particulares-ensino-superior).

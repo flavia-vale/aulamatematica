@@ -391,3 +391,11 @@ dia, antes deste deploy, foram lidas com R$ 80): `/`,
 `/professor-particular-de-matematica`, `/aulas-de-matematica-online`,
 `/reforco-escolar-matematica`, `/blog/quanto-custa-aula-particular-matematica`,
 `/enem-matematica`.
+
+### Mesmo dia: artigo da EPCAR e preço da faculdade
+
+| Rota | Motivo do pedido | Pedido em | Indexada? |
+|---|---|---|---|
+| `/blog/epcar-matematica-o-que-cai-como-preparar` | página nova | pendente | |
+| `/aulas-particulares-ensino-superior` | preço publicado, R$ 60 | pendente | |
+| `/aula-particular-de-calculo-1` | preço publicado, R$ 60 | pendente | |

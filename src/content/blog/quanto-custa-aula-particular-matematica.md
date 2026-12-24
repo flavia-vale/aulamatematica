@@ -48,7 +48,7 @@ Duas coisas que esses números mostram e que surpreendem quem está pesquisando.
 
 Minhas aulas são de 50 minutos.
 
-- **Online, para todo o Brasil: R$ 60 por aula**, do 1º ano do fundamental ao 3º do ensino médio. Não há aula presencial.
+- **Online, para todo o Brasil: R$ 60 por aula**, do 1º ano do fundamental ao 3º do ensino médio, e também nas matérias de faculdade (Cálculo, GAAL, Estatística). Não há aula presencial.
 - **Aula diagnóstica de 30 minutos: gratuita.**
 
 Esses valores valem desde dezembro de 2026. Coloco a data de propósito: preço publicado sem data envelhece em silêncio e vira informação errada seis meses depois.
@@ -65,7 +65,7 @@ Aqui a família fala comigo direto pelo WhatsApp, sem taxa, assinatura ou cadast
 
 **Deslocamento.** É o maior fator isolado no presencial. Vale perguntar se o valor anunciado já inclui a ida até você ou se há acréscimo por quilômetro.
 
-**Nível de ensino.** Fundamental, médio e superior são mercados diferentes. Ensino superior custa quase o dobro porque o conteúdo é mais específico e há menos gente disponível.
+**Nível de ensino.** Fundamental, médio e superior são mercados diferentes. No mercado, ensino superior custa quase o dobro, porque o conteúdo é mais específico e há menos gente disponível.
 
 **Urgência.** Aula marcada para amanhã, véspera de prova, fim de semana. Muitos professores cobram mais, e faz sentido.
 

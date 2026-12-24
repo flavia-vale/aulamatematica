@@ -100,12 +100,13 @@ export const atualizacoes: Record<string, string> = {
   '/aulas-particulares-ensino-superior': '2026-12-23',
   // 09/10: as seis páginas de matéria ganharam o artigo de GAAL na leitura relacionada.
   // 18/11: fim do presencial (descrição, FAQ e bloco de modalidade).
-  '/aula-particular-de-pre-calculo': '2026-11-18',
-  '/aula-particular-de-calculo-1': '2026-11-18',
-  '/aula-particular-de-calculo-2': '2026-11-18',
-  '/aula-particular-de-calculo-3': '2026-11-18',
-  '/aula-particular-de-estatistica-e-probabilidade': '2026-11-18',
-  '/aula-particular-de-geometria-analitica-e-algebra-linear': '2026-11-18',
+  // 23/12: preço publicado, R$ 60.
+  '/aula-particular-de-pre-calculo': '2026-12-23',
+  '/aula-particular-de-calculo-1': '2026-12-23',
+  '/aula-particular-de-calculo-2': '2026-12-23',
+  '/aula-particular-de-calculo-3': '2026-12-23',
+  '/aula-particular-de-estatistica-e-probabilidade': '2026-12-23',
+  '/aula-particular-de-geometria-analitica-e-algebra-linear': '2026-12-23',
 
   // Bio reescrita em 17/09 (ensino superior); em 18/09 entrou um artigo novo
   // na leitura relacionada. O bloco "quem mantém este site" é de rodapé, e

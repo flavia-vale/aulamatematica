@@ -141,15 +141,17 @@ export const site = {
  * produzem **pouca impressão por natureza**. Isso não é defeito de título.
  * O que se mede aqui é conversa por impressão, não volume.
  *
- * `preco` fica NULO de propósito: o valor de ensino superior ainda não foi
- * definido pela dona do projeto, e a faixa de fundamental e médio (R$ 60)
- * ancoraria a operação muito abaixo do mercado desta linha. Enquanto for
- * nulo, as páginas não exibem R$ e o schema não declara oferta com preço.
+ * Preço: R$ 60 desde 23/12/2026, decisão da dona do projeto, igual ao do
+ * fundamental e médio. Até essa data ficava sem valor publicado, porque a faixa
+ * de mercado é mais alta (R$ 80 a R$ 140); o dado foi apresentado e a decisão
+ * foi publicar R$ 60.
  */
-export const precoSuperior: { valor: number | null; vigencia: string | null } = {
-  valor: null,
-  vigencia: null,
-};
+export const precoSuperior = {
+  valor: 60,
+  duracaoMin: 50,
+  vigencia: '2026-12',
+  vigenciaTexto: 'dezembro de 2026',
+} as const;
 
 export interface MateriaSuperior {
   slug: string;
